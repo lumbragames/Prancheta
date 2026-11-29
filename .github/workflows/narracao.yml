@@ -1,0 +1,28 @@
+name: Narração (voz IA)
+on:
+  push:
+    branches: [shorts]
+    paths: ['narracao/*.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: shorts }
+      - run: pip install edge-tts==7.*
+      - name: Gerar áudios que faltam
+        run: |
+          for f in narracao/*.txt; do
+            out="${f%.txt}.mp3"; [ -f "$out" ] && continue
+            voz=$(head -1 "$f" | sed -n 's/^#voz=//p'); voz=${voz:-pt-BR-AntonioNeural}
+            vel=$(head -2 "$f" | sed -n 's/^#vel=//p'); vel=${vel:-+8%}
+            grep -v '^#' "$f" > /tmp/t.txt
+            edge-tts --voice "$voz" --rate="$vel" -f /tmp/t.txt --write-media "$out" --write-subtitles "${f%.txt}.vtt"
+          done
+      - name: Salvar
+        run: |
+          git config user.name "Lumbra Games"; git config user.email "lumbragames2026@gmail.com"
+          git add narracao; git diff --cached --quiet || (git commit -m "Narração gerada" && git push)
