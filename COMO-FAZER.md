@@ -1,0 +1,20 @@
+# Como fazer e postar um short do Prancheta (instruções para a tarefa agendada)
+
+1. Clonar este branch: `git clone --depth 1 -b shorts https://github.com/lumbragames/prancheta shorts`
+   e o site/APK: `git clone --depth 1 https://github.com/lumbragames/prancheta site` (precisa de add_repo lumbragames/prancheta com push).
+2. Extrair o jogo do APK: `mkdir apkx && cd apkx && unzip -q ../site/prancheta.apk 'assets/*'` e servir: `cd assets && python3 -m http.server 8765 &`.
+3. Capturar telas reais (1920x1080) com Playwright + /usr/bin/google-chrome: `python3 tools/capture.py shots "<Clube>"`
+   (gera título, modos, clubes, início da carreira e abas ELENCO/TÁTICA/BASE/JOGOS/MERCADO/CLUBE/CARREIRA/NEGÓCIOS/MUNDO).
+   Para telas diferentes use `tools/explore.py '["Pular","Agora não","COMEÇAR", ...]'` (clica por texto, salva shots/x.png).
+   Varie o clube (ex.: Série D, clubes de outros países) e as abas/sub-abas a cada vídeo.
+4. Escrever o roteiro JSON (ver `roteiros/`): 5–7 cenas, total entre 30 e 60 s (cena ~5–6 s + final 4–5 s).
+   Gancho forte nos primeiros 3 s. Só afirmar o que o jogo realmente tem (confira nas telas). Sem números inventados.
+5. Música original: `python3 tools/music.py music.wav <duração+1> <seed>`; render: `python3 tools/render.py roteiro.json videos/<nome>.mp4`.
+   Conferir frames com ffmpeg antes de postar. Duração 30–60 s obrigatória.
+6. Commit do vídeo + roteiro + histórico neste branch e push. URL pública:
+   `https://raw.githubusercontent.com/lumbragames/Prancheta/shorts/videos/<nome>.mp4`
+7. Cloudinary `upload-asset` (resource_type video, asset_folder prancheta-shorts) com essa URL → usar o `secure_url`.
+8. Windsor: YouTube `upload_video` (conta 134647, public, made_for_kids false, category 20), Instagram `create_video_post`
+   (conta 17841466728286369, Reels), TikTok `create_video_post` (conta _000c57zabiqfmDSbrizqmoX6a4Te8KMsKA2).
+   Se der rate limit, esperar 1–2 min e tentar de novo (até 3 vezes). Se uma rede falhar, postar nas outras e registrar.
+9. Atualizar `historico.md` (data, tema, ids/erros) para nunca repetir tema seguido.
