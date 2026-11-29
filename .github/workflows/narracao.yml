@@ -13,6 +13,7 @@ jobs:
       - uses: actions/checkout@v4
         with: { ref: shorts }
       - run: pip install edge-tts==7.*
+      - run: edge-tts --list-voices | grep -i "pt-BR" > narracao/vozes-ptbr.txt || true
       - name: Gerar áudios que faltam
         run: |
           for f in narracao/*.txt; do
@@ -20,7 +21,7 @@ jobs:
             voz=$(head -1 "$f" | sed -n 's/^#voz=//p'); voz=${voz:-pt-BR-AntonioNeural}
             vel=$(head -2 "$f" | sed -n 's/^#vel=//p'); vel=${vel:-+8%}
             grep -v '^#' "$f" > /tmp/t.txt
-            edge-tts --voice "$voz" --rate="$vel" -f /tmp/t.txt --write-media "$out" --write-subtitles "${f%.txt}.vtt"
+            edge-tts --voice "$voz" --rate="$vel" -f /tmp/t.txt --write-media "$out" --write-subtitles "${f%.txt}.vtt" || echo "falhou $f"
           done
       - name: Salvar
         run: |
