@@ -45,6 +45,15 @@ def make_bg(seed):
 
 def main():
     spec = json.load(open(sys.argv[1])); out = sys.argv[2]
+    import os
+    def alen(f): return float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",f]).decode().strip())
+    vdir = spec.get("voice_dir")
+    if vdir:
+        for k, s_ in enumerate(spec["scenes"]):
+            f = f"{vdir}-{k+1:02d}.mp3"
+            if os.path.exists(f): s_["voice"] = f; s_["dur"] = max(s_.get("dur", 4), alen(f) + 0.6)
+        f = f"{vdir}-fim.mp3"
+        if os.path.exists(f): spec["end"]["voice"] = f; spec["end"]["dur"] = max(spec["end"].get("dur", 4), alen(f) + 0.8)
     random.seed(spec.get("seed", 1))
     base = make_bg(0)
     imgs = {s["img"]: Image.open(s["img"]).convert("RGB") for s in spec["scenes"]}
@@ -54,8 +63,8 @@ def main():
     total = sum(s["dur"] for s in scenes) + end.get("dur", 5)
     nfr = int(total * FPS)
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                           "-i", spec.get("music", "music.wav"), "-shortest", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
-                           "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
+                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+                           "-movflags", "+faststart", out + ".v.mp4"], stdin=subprocess.PIPE)
     bgimg = Image.fromarray(base.astype(np.uint8))
     # brilho de fundo
     glow = Image.new("RGBA", (W, H), (0, 0, 0, 0)); gd = ImageDraw.Draw(glow)
@@ -125,6 +134,20 @@ def main():
             d.rounded_rectangle([bx, yy+60, bx+bw, yy+60+96*pulse], 48, fill=GREEN + (A,)); d.text((bx+45, yy+87), btn, font=ft, fill=(4, 30, 18, A))
         ff.stdin.write(frame.convert("RGB").tobytes())
     ff.stdin.close(); ff.wait()
+    # áudio: música (abaixada quando tem voz) + vozes no início de cada cena
+    music = spec.get("music", "music.wav")
+    ins = ["-i", out + ".v.mp4", "-i", music]; filt = []; labels = []
+    voices = [(starts[k] + 0.25, sc["voice"]) for k, sc in enumerate(scenes) if sc.get("voice")]
+    if end.get("voice"): voices.append((starts[-1] + scenes[-1]["dur"] + 0.3, end["voice"]))
+    for j, (st, f) in enumerate(voices):
+        ins += ["-i", f]; ms = int(st * 1000)
+        filt.append(f"[{j+2}:a]adelay={ms}|{ms},volume=1.6[v{j}]"); labels.append(f"[v{j}]")
+    mv = "0.28" if voices else "0.9"
+    filt.append(f"[1:a]atrim=0:{total},volume={mv}[m]")
+    filt.append("[m]" + "".join(labels) + f"amix=inputs={len(labels)+1}:duration=first:normalize=0,alimiter=limit=0.95[a]")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *ins, "-filter_complex", ";".join(filt), "-map", "0:v", "-map", "[a]",
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-t", f"{total}", "-movflags", "+faststart", out], check=True)
+    os.remove(out + ".v.mp4")
     print("ok", out, f"{total:.1f}s")
 
 if __name__ == "__main__": main()

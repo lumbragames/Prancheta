@@ -1,0 +1,135 @@
+{
+ "hook": "Isso não é só um jogo de treinador",
+ "seed": 3,
+ "music": "music.wav",
+ "scenes": [
+  {
+   "img": "/home/claude/vid/shots/01_titulo.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    0,
+    120,
+    1100,
+    960
+   ],
+   "tag": "PRANCHETA 6.3",
+   "title": "Do sub-20 ao império do futebol",
+   "caption": "Manager de futebol brasileiro, feito no celular, grátis pra Android.",
+   "dur": 5.5,
+   "say": "Isso não é só um jogo de treinador. Esse é o Prancheta."
+  },
+  {
+   "img": "/home/claude/vid/shots/03_modos.png",
+   "from": [
+    0,
+    60,
+    1920,
+    1020
+   ],
+   "to": [
+    640,
+    180,
+    1280,
+    900
+   ],
+   "tag": "CARREIRA",
+   "title": "Escolha como começar",
+   "caption": "Na base do sub-20, como técnico sem fama ou no modo livre com dinheiro no bolso.",
+   "dur": 5.5,
+   "say": "Você escolhe como começar: na base do sub-20, como técnico sem fama, ou no modo livre, já com dinheiro no bolso."
+  },
+  {
+   "img": "/home/claude/vid/shots/07_inicio.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    30,
+    40,
+    1380,
+    700
+   ],
+   "tag": "SÉRIE A ATÉ SÉRIE D",
+   "title": "Qualquer clube do Brasil",
+   "caption": "Brasileirão, estaduais, copas e até Mundial de Clubes.",
+   "dur": 6,
+   "say": "Dá pra pegar qualquer clube do Brasil, da Série A até a Série D."
+  },
+  {
+   "img": "/home/claude/vid/shots/08_tática.png",
+   "from": [
+    100,
+    60,
+    1150,
+    820
+   ],
+   "to": [
+    180,
+    180,
+    950,
+    760
+   ],
+   "tag": "TÁTICA",
+   "title": "Monte o seu time",
+   "caption": "Arraste os jogadores no campinho, mude a formação e veja tudo mudar em campo.",
+   "dur": 5.5,
+   "say": "Monta o time do seu jeito, arrastando os jogadores direto no campinho."
+  },
+  {
+   "img": "/home/claude/vid/shots/08_mercado.png",
+   "from": [
+    100,
+    300,
+    1820,
+    780
+   ],
+   "to": [
+    100,
+    520,
+    1150,
+    800
+   ],
+   "tag": "MERCADO",
+   "title": "Contrate estrelas",
+   "caption": "Negocie, faça propostas e traga reforços com o orçamento do clube.",
+   "dur": 5.5,
+   "say": "Vai no mercado, negocia e traz estrela pro seu elenco."
+  },
+  {
+   "img": "/home/claude/vid/shots/08_negócios.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    1000,
+    40,
+    920,
+    700
+   ],
+   "tag": "NEGÓCIOS",
+   "title": "Compre um clube (SAF)",
+   "caption": "Ou funde o seu do zero, crie sua marca e vire presidente.",
+   "dur": 6,
+   "say": "E o melhor: você pode comprar um clube pela SAF, ou fundar o seu do zero."
+  }
+ ],
+ "end": {
+  "title": "Prancheta grátis",
+  "caption": "Manager de futebol para Android · Lumbra Games",
+  "button": "BAIXE GRÁTIS · LINK NA BIO",
+  "dur": 4.5,
+  "say": "Prancheta é grátis pra Android. Baixa pelo link na bio!"
+ },
+ "voice_dir": "narracao/002-voz"
+}
