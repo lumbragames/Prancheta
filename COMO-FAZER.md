@@ -15,7 +15,7 @@
    (workflow .github/workflows/narracao.yml, voz pt-BR-AntonioNeural, grátis) gera os MP3 em narracao/. Depois coloque
    "voice_dir": "narracao/<id>" no roteiro. O render ajusta a duração de cada cena à fala e abaixa a música sob a voz.
    Mantenha o total entre 30 e 60 s (falas curtas). Exemplo completo: roteiros/002-voz.json.
-   VOZ: use "voz": "pt-BR-ThalitaMultilingualNeural" e "vel": "+0%" no roteiro (a Antonio ficou robótica; o dono pediu voz menos robótica).
+   VOZ: use SEMPRE "voz": "en-US-BrianMultilingualNeural" e "vel": "+0%" no roteiro (voz escolhida pelo dono; ela fala português com os textos em português).
    PRONÚNCIA: nos textos "say", NUNCA escreva "SAF" — escreva sempre "Sáfe" (senão a voz soletra S-A-F). Na tela pode continuar "SAF".
    ROTEIRO MENOS ROBÓTICO (pedido do dono): nada de frase de propaganda/lista de recursos. Fale como um jogador contando
    o que fez, em primeira pessoa, com gíria leve e reação: "Olha o que aconteceu...", "peguei o Remo na Série D...",

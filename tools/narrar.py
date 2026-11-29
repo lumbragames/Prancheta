@@ -4,7 +4,7 @@ Uso: python3 tools/narrar.py roteiros/<id>.json <id>   (rodar dentro do clone do
 Depois use "voice_dir": "narracao/<id>" no roteiro para o render.py."""
 import json, sys, subprocess, time, os
 r = json.load(open(sys.argv[1])); vid = sys.argv[2]
-voz = r.get("voz", "pt-BR-AntonioNeural"); vel = r.get("vel", "+10%")
+voz = r.get("voz", "en-US-BrianMultilingualNeural"); vel = r.get("vel", "+0%")
 files = []
 for k, s in enumerate(r["scenes"]):
     if s.get("say"): files.append((f"narracao/{vid}-{k+1:02d}", s["say"]))
