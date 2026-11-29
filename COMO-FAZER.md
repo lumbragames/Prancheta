@@ -31,3 +31,11 @@
    (conta 17841466728286369, Reels), TikTok `create_video_post` (conta _000c57zabiqfmDSbrizqmoX6a4Te8KMsKA2).
    Se der rate limit, esperar 1–2 min e tentar de novo (até 3 vezes). Se uma rede falhar, postar nas outras e registrar.
 9. Atualizar `historico.md` (data, tema, ids/erros) para nunca repetir tema seguido.
+
+10. FILA DE PENDENTES: antes de fazer o vídeo novo, leia historico.md. Todo vídeo cujo post FALHOU no YouTube ou no TikTok
+    (e que o dono não marcou como postado à mão) deve ser tentado de novo nessas redes, com o mesmo secure_url do Cloudinary,
+    só do dia atual ou do anterior. Marque no histórico o resultado. Exceção: 2026-11-29 manhã (base e joias) — o dono já postou à mão
+    no TikTok, não repostar lá.
+11. TikTok: se der "URL must be on a domain ... verified for Windsor's TikTok app", tente UMA vez com a URL do Cloudinary e uma
+    com a raw.githubusercontent; se as duas falharem, registre e siga (chamado aberto no Windsor, ref. 59589084).
+    YouTube: "rate-limited" — até 3 tentativas com 2 min de intervalo; se falhar, fica na fila para a próxima tarefa.
