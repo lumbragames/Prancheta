@@ -1,0 +1,127 @@
+{
+ "hook": "Achei uma joia na base desse jogo",
+ "seed": 7,
+ "music": "music.wav",
+ "scenes": [
+  {
+   "img": "shots/08_base.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    150,
+    320,
+    850,
+    765
+   ],
+   "tag": "BASE",
+   "title": "Revele craques da base",
+   "caption": "Sub-20 completo com idade, geral e potencial de cada garoto.",
+   "dur": 5.5
+  },
+  {
+   "img": "shots/b_sub17.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    860,
+    330,
+    560,
+    505
+   ],
+   "tag": "SUB-17",
+   "title": "Tem até Sub-17",
+   "caption": "Elenco próprio e Brasileirão Sub-17 com tabela e jogos.",
+   "dur": 5.5
+  },
+  {
+   "img": "shots/b_olheiros.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    60,
+    280,
+    880,
+    790
+   ],
+   "tag": "OLHEIROS",
+   "title": "Mande olheiros pelo mundo",
+   "caption": "Do Nordeste à Inglaterra atrás de garotos de 15 a 17 anos. Joias raras aparecem!",
+   "dur": 6
+  },
+  {
+   "img": "shots/b_outras.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    240,
+    420,
+    1000,
+    900
+   ],
+   "tag": "OUTRAS BASES",
+   "title": "Garimpe outras bases",
+   "caption": "Jovens de clubes do mundo todo, com potencial e preço.",
+   "dur": 5.5
+  },
+  {
+   "img": "shots/b_academias.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    60,
+    300,
+    1000,
+    900
+   ],
+   "tag": "ACADEMIAS",
+   "title": "Construa academias",
+   "caption": "Academia nacional, centro internacional, parceria com clube menor e mais.",
+   "dur": 6
+  },
+  {
+   "img": "shots/b_estrutura.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    1300,
+    180,
+    660,
+    595
+   ],
+   "tag": "ESTRUTURA",
+   "title": "Invista nas categorias de base",
+   "caption": "Garotos melhores surgem e evoluem mais rápido.",
+   "dur": 5.5
+  }
+ ],
+ "end": {
+  "title": "Prancheta grátis",
+  "caption": "Manager de futebol para Android · Lumbra Games",
+  "button": "BAIXE GRÁTIS · LINK NA BIO",
+  "dur": 4.5
+ }
+}
