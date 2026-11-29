@@ -9,6 +9,12 @@
    Varie o clube (ex.: Série D, clubes de outros países) e as abas/sub-abas a cada vídeo.
 4. Escrever o roteiro JSON (ver `roteiros/`): 5–7 cenas, total entre 30 e 60 s (cena ~5–6 s + final 4–5 s).
    Gancho forte nos primeiros 3 s. Só afirmar o que o jogo realmente tem (confira nas telas). Sem números inventados.
+4b. NARRAÇÃO COM VOZ DE IA (obrigatória — vídeo sem voz fica ruim): cada cena tem o campo "say" (1–2 frases curtas, faladas,
+   naturais, empolgadas, em português do Brasil) e o "end" também tem "say" (chamada: "baixa grátis pelo link na bio").
+   Rode `python3 tools/narrar.py roteiros/<id>.json <id>` dentro deste clone: ele faz push dos textos e o GitHub Actions
+   (workflow .github/workflows/narracao.yml, voz pt-BR-AntonioNeural, grátis) gera os MP3 em narracao/. Depois coloque
+   "voice_dir": "narracao/<id>" no roteiro. O render ajusta a duração de cada cena à fala e abaixa a música sob a voz.
+   Mantenha o total entre 30 e 60 s (falas curtas). Exemplo completo: roteiros/002-voz.json.
 5. Música original: `python3 tools/music.py music.wav <duração+1> <seed>`; render: `python3 tools/render.py roteiro.json videos/<nome>.mp4`.
    Conferir frames com ffmpeg antes de postar. Duração 30–60 s obrigatória.
 6. Commit do vídeo + roteiro + histórico neste branch e push. URL pública:
