@@ -1,0 +1,3 @@
+#voz=pt-BR-AntonioNeural
+#vel=+10%
+Monta o time do seu jeito, arrastando os jogadores direto no campinho.

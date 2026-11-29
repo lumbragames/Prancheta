@@ -1,0 +1,3 @@
+#voz=pt-BR-AntonioNeural
+#vel=+10%
+Prancheta é grátis pra Android. Baixa pelo link na bio!

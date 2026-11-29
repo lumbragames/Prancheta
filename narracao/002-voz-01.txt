@@ -1,0 +1,3 @@
+#voz=pt-BR-AntonioNeural
+#vel=+10%
+Isso não é só um jogo de treinador. Esse é o Prancheta.
