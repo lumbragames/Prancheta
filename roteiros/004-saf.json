@@ -1,0 +1,137 @@
+{
+ "hook": "Dá pra COMPRAR um clube nesse jogo?!",
+ "seed": 11,
+ "music": "music.wav",
+ "voz": "en-US-BrianMultilingualNeural",
+ "vel": "+0%",
+ "scenes": [
+  {
+   "img": "/home/claude/vid/shots/08_negócios.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    1000,
+    60,
+    800,
+    720
+   ],
+   "tag": "NEGÓCIOS",
+   "title": "Comprar clube (SAF)",
+   "caption": "Eu era só o técnico do Vasco... até abrir essa aba.",
+   "dur": 5.5,
+   "say": "Olha o que eu achei... Eu tava só treinando o Vasco, e aí abri a aba de negócios. Dá pra comprar um clube pela Sáfe!"
+  },
+  {
+   "img": "/home/claude/vid/shots/s_saf1.png",
+   "from": [
+    100,
+    90,
+    1150,
+    1035
+   ],
+   "to": [
+    140,
+    440,
+    760,
+    684
+   ],
+   "tag": "COMPRAR SAF",
+   "title": "Clubes à venda",
+   "caption": "Escolhe a liga e vê o preço de cada clube.",
+   "dur": 5.5,
+   "say": "Fui direto na Série D... cada clube com o seu preço. Monte Roraima, Humaitá, Atlético Cearense..."
+  },
+  {
+   "img": "/home/claude/vid/shots/s_saf2.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    830,
+    0,
+    1090,
+    980
+   ],
+   "tag": "51% = CONTROLE",
+   "title": "Você terá o controle do clube",
+   "caption": "Com 51% das ações você escolhe o técnico — pode ser você.",
+   "dur": 6,
+   "say": "Escolhi o Atlético Cearense. Com cinquenta e um por cento, eu viro o dono... e posso até me colocar de técnico."
+  },
+  {
+   "img": "/home/claude/vid/shots/s_saf2.png",
+   "from": [
+    830,
+    0,
+    1090,
+    980
+   ],
+   "to": [
+    830,
+    330,
+    720,
+    650
+   ],
+   "tag": "FUNDO PARCEIRO",
+   "title": "Faltou grana? Chama um fundo",
+   "caption": "O fundo compra até 30% junto com você.",
+   "dur": 5.5,
+   "say": "Só que custa um vírgula quatro milhão... e eu tenho cento e cinquenta mil. Aí que vem o truque: dá pra trazer um fundo parceiro junto."
+  },
+  {
+   "img": "/home/claude/vid/shots/08_negócios.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    125,
+    285,
+    890,
+    800
+   ],
+   "tag": "PATRIMÔNIO",
+   "title": "Junte salário e invista",
+   "caption": "CDI, ações, imóveis, empresas... tudo vira patrimônio.",
+   "dur": 5.5,
+   "say": "Enquanto isso... é juntar salário e investir. CDI, ações, imóveis."
+  },
+  {
+   "img": "/home/claude/vid/shots/s_saf1.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    130,
+    95,
+    800,
+    720
+   ],
+   "tag": "PLANO B",
+   "title": "Ou funde o seu do zero",
+   "caption": "Começa na várzea e pode chegar à elite.",
+   "dur": 5.5,
+   "say": "E se não der... plano B: fundar meu próprio clube, começar na várzea e subir até a elite."
+  }
+ ],
+ "end": {
+  "title": "Prancheta grátis",
+  "caption": "Manager de futebol para Android · Lumbra Games",
+  "button": "BAIXE GRÁTIS · LINK NA BIO",
+  "dur": 4.5,
+  "say": "Se quiser testar, é grátis pra Android. Link na bio!"
+ },
+ "voice_dir": "narracao/004-saf"
+}
