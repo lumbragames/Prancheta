@@ -1,0 +1,150 @@
+{
+ "hook": "Criei um jogador de 16 anos...",
+ "seed": 23,
+ "music": "music.wav",
+ "voz": "en-US-BrianMultilingualNeural",
+ "vel": "+0%",
+ "scenes": [
+  {
+   "img": "/home/claude/vid/final/gol1.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    430,
+    250,
+    1490,
+    1070
+   ],
+   "tag": "CARREIRA DE JOGADOR",
+   "title": "Gol na estreia contra o Inter",
+   "caption": "Copa do Brasil, fora de casa, 16 anos.",
+   "say": "Olha isso... dezesseis anos, estreia na Copa do Brasil contra o Internacional... e eu marco!"
+  },
+  {
+   "img": "/home/claude/vid/final/estilo.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    0,
+    120,
+    1300,
+    1060
+   ],
+   "tag": "NOVO MODO · 7.0",
+   "title": "Eu criei o meu jogador",
+   "caption": "Posição, perna boa, altura e arquétipo.",
+   "say": "Calma, deixa eu voltar. Agora tem carreira de jogador! Criei o Kauã... ponta direita, driblador."
+  },
+  {
+   "img": "/home/claude/vid/final/peneira.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    0,
+    100,
+    1260,
+    1080
+   ],
+   "tag": "PENEIRA",
+   "title": "Da várzea pra peneira",
+   "caption": "Os clubes que querem você aparecem na peneira.",
+   "say": "Escolhi a história de quem foi descoberto na várzea... fiz a peneira, e o Inter de Limeira me quis."
+  },
+  {
+   "img": "/home/claude/vid/final/contrato.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    500,
+    300,
+    1420,
+    1080
+   ],
+   "tag": "CONTRATO",
+   "title": "Contrato assinado!",
+   "caption": "Começa como promessa: tem que ganhar a confiança do técnico.",
+   "say": "Contrato assinado! E aí que vem a melhor parte..."
+  },
+  {
+   "img": "/home/claude/vid/final/pre.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    830,
+    0,
+    1920,
+    1000
+   ],
+   "tag": "1º JOGO",
+   "title": "Titular contra o Internacional",
+   "caption": "Objetivo: participar de 1 gol.",
+   "say": "Primeiro jogo: contra o Internacional, fora de casa. E de titular!"
+  },
+  {
+   "img": "/home/claude/vid/final/lance.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    420,
+    560,
+    1500,
+    1080
+   ],
+   "tag": "LANCE DECISIVO",
+   "title": "O jogo pausa no seu lance",
+   "caption": "Você escolhe a jogada e acerta o tempo.",
+   "say": "Na partida, o jogo pausa nos meus lances... eu escolho a jogada e tenho que acertar o tempo."
+  },
+  {
+   "img": "/home/claude/vid/final/intervalo.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    300,
+    0,
+    1640,
+    1080
+   ],
+   "tag": "DOIS GOLS",
+   "title": "2 gols meus... mas o Inter não perdoou",
+   "caption": "Intervalo: 3 a 2 pro Inter. Minha nota: 8.4.",
+   "say": "Fiz dois gols! Mas o Inter tava sobrando... três a dois no intervalo. E eu com nota oito ponto quatro."
+  }
+ ],
+ "end": {
+  "title": "Prancheta grátis",
+  "caption": "Carreira de Jogador · manager de futebol para Android",
+  "button": "BAIXE GRÁTIS · LINK NA BIO",
+  "dur": 4.5,
+  "say": "Quer criar a sua lenda? É grátis pra Android. Link na bio!"
+ },
+ "voice_dir": "narracao/005-jogador"
+}
