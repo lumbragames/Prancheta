@@ -1,0 +1,31 @@
+{
+ "hook": "Duvido você bater esse placar...",
+ "seed": 31,
+ "music": "music.wav",
+ "voz": "en-US-BrianMultilingualNeural",
+ "vel": "+0%",
+ "scenes": [
+  {"img": "/home/claude/vid/final/fim.png", "from": [560, 0, 1160, 1044], "to": [790, 30, 700, 630],
+   "tag": "DESAFIO DA SEMANA", "title": "1770 pontos com o Ceará", "caption": "4 vitórias e 1 empate. Cinco jogos fora de casa.",
+   "say": "Mil setecentos e setenta pontos... com o Ceará. E eu duvido você bater isso."},
+  {"img": "/home/claude/vid/final/des2.png", "from": [0, 0, 1920, 1080], "to": [270, 160, 1000, 900],
+   "tag": "ONLINE", "title": "Todo mundo pega o mesmo time", "caption": "Desafio da Semana: um clube, cinco jogos. Prêmio pro 1º: moldura e título.",
+   "say": "Deixa eu explicar. Toda semana sai um desafio, e todo mundo joga com o mesmo time. Essa semana... o Ceará."},
+  {"img": "/home/claude/vid/final/des2.png", "from": [270, 340, 720, 650], "to": [1180, 340, 720, 650],
+   "tag": "5 JOGOS FORA", "title": "Maratona na casa deles", "caption": "Burnley, Fulham, Everton, Corinthians e mais um.",
+   "say": "Só que é maratona fora de casa... Burnley, Fulham, Everton, Corinthians... tudo na casa deles."},
+  {"img": "/home/claude/vid/final/d02.png", "from": [380, 110, 1540, 970], "to": [1170, 120, 740, 666],
+   "tag": "TÁTICA", "title": "Aqui não tem sorte", "caption": "Mesma escalação e mesma tática = mesmo placar.",
+   "say": "E aqui não tem sorte, não. Mesma escalação, mesma tática... mesmo placar. Então montei a minha e fui."},
+  {"img": "/home/claude/vid/final/jogos123.png", "from": [0, 0, 1560, 1405], "to": [150, 560, 1260, 1135],
+   "tag": "RESULTADOS", "title": "5 a 0 no Everton!", "caption": "2x0 no Burnley, 1x0 no Fulham, 5x0 no Everton.",
+   "say": "Dois a zero no Burnley, um a zero no Fulham... e aí que vem a melhor parte. Cinco a zero no Everton!"},
+  {"img": "/home/claude/vid/final/jogos45.png", "from": [0, 0, 1560, 1405], "to": [100, 150, 1360, 1225],
+   "tag": "FINAL", "title": "3 a 2 no Corinthians", "caption": "Último jogo: 0x0. Vitória vale 300, empate 100.",
+   "say": "Três a dois no Corinthians, jogo pegado... e no último travou no zero a zero. Mas o recorde ficou."}
+ ],
+ "end": {"title": "Prancheta grátis", "caption": "Desafio da Semana · manager de futebol para Android",
+  "button": "BAIXE GRÁTIS · LINK NA BIO", "dur": 4.5,
+  "say": "Toda semana tem desafio novo. Se quiser tentar, é grátis... link na bio!"},
+ "voice_dir": "narracao/006-desafio"
+}
