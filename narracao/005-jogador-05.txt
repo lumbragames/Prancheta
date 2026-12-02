@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+Primeiro jogo: Copa do Brasil, fora de casa, contra o Internacional. E de titular!

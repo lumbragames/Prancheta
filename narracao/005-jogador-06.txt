@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+Na partida, o jogo pausa nos meus lances... eu escolho a jogada e tenho que acertar o tempo.
