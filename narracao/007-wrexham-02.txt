@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+Comecei do zero... técnico em início de carreira. Sem fama, sem dinheiro, e podendo pegar time de qualquer país.

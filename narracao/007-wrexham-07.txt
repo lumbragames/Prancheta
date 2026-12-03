@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+Um a zero no intervalo. E agora... o que você falaria pro time no vestiário?

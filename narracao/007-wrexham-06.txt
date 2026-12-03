@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+Bola rolando... e o time entrou pressionando, do jeitinho que o auxiliar falou.
