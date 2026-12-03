@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+Aí eu fui com tudo... cem mil numa campanha de publicidade.

@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+Então eu coloquei dinheiro do meu salário na empresa... e contratei mais dez funcionários.

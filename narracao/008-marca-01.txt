@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+Olha isso... cento e sete mil em vendas por semana. E a marca... é minha.
