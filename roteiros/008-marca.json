@@ -1,0 +1,150 @@
+{
+ "hook": "Técnico do Fortaleza... e dono de uma marca?",
+ "seed": 8,
+ "music": "music.wav",
+ "voz": "en-US-BrianMultilingualNeural",
+ "vel": "+0%",
+ "scenes": [
+  {
+   "img": "/home/claude/vid/jan/u_co20.png",
+   "from": [
+    380,
+    0,
+    1540,
+    960
+   ],
+   "to": [
+    1140,
+    125,
+    760,
+    690
+   ],
+   "tag": "NEGÓCIOS",
+   "title": "R$ 107 mil por semana",
+   "caption": "Vendas da minha própria marca de material esportivo.",
+   "say": "Olha isso... cento e sete mil em vendas por semana. E a marca... é minha."
+  },
+  {
+   "img": "/home/claude/vid/jan/e_fundar.png",
+   "from": [
+    810,
+    0,
+    1110,
+    1000
+   ],
+   "to": [
+    830,
+    80,
+    1000,
+    910
+   ],
+   "tag": "MARCA PRÓPRIA",
+   "title": "Fundei a Jangada Sports",
+   "caption": "Material esportivo, com os R$ 150 mil que eu tinha no bolso.",
+   "say": "Eu sou técnico do Fortaleza... e peguei os cento e cinquenta mil que eu tinha pra fundar a Jangada Sports."
+  },
+  {
+   "img": "/home/claude/vid/jan/m_campanha.png",
+   "from": [
+    380,
+    0,
+    1540,
+    740
+   ],
+   "to": [
+    470,
+    0,
+    990,
+    900
+   ],
+   "tag": "PUBLICIDADE",
+   "title": "100 mil em campanha",
+   "caption": "Mais gente conhece a marca, mais vendas e seguidores.",
+   "say": "Aí eu fui com tudo... cem mil numa campanha de publicidade."
+  },
+  {
+   "img": "/home/claude/vid/jan/o_co10.png",
+   "from": [
+    380,
+    130,
+    1540,
+    640
+   ],
+   "to": [
+    390,
+    125,
+    760,
+    690
+   ],
+   "tag": "10 JOGOS DEPOIS",
+   "title": "Dando prejuízo",
+   "caption": "Caixa zerado, dívida e fábrica no limite.",
+   "say": "Dez jogos depois... caixa zerado, dívida, e a fábrica no limite. Quase quebrei."
+  },
+  {
+   "img": "/home/claude/vid/jan/t_hire.png",
+   "from": [
+    380,
+    130,
+    1540,
+    800
+   ],
+   "to": [
+    1150,
+    395,
+    745,
+    680
+   ],
+   "tag": "A VIRADA",
+   "title": "Contratei mais 10",
+   "caption": "Dinheiro do meu salário na empresa e mais produção.",
+   "say": "Então eu coloquei dinheiro do meu salário na empresa... e contratei mais dez funcionários."
+  },
+  {
+   "img": "/home/claude/vid/jan/u_co20.png",
+   "from": [
+    380,
+    130,
+    1540,
+    820
+   ],
+   "to": [
+    770,
+    125,
+    760,
+    690
+   ],
+   "tag": "MAIS 10 JOGOS",
+   "title": "Voltou a dar lucro",
+   "caption": "Empresa avaliada em R$ 282 mil.",
+   "say": "Mais dez jogos... e virou! Voltou a dar lucro, e a empresa já vale duzentos e oitenta e dois mil."
+  },
+  {
+   "img": "/home/claude/vid/jan/v_social20.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    1120,
+    390,
+    770,
+    700
+   ],
+   "tag": "REDES SOCIAIS",
+   "title": "49 mil seguidores",
+   "caption": "E o técnico fazendo propaganda da própria marca.",
+   "say": "E o melhor... quarenta e nove mil seguidores. O técnico do Fortaleza fazendo propaganda da própria marca."
+  }
+ ],
+ "end": {
+  "title": "Prancheta grátis",
+  "caption": "Carreira de técnico, negócios e marca própria · Android",
+  "button": "BAIXE GRÁTIS · LINK NA BIO",
+  "dur": 4.5,
+  "say": "Se quiser montar a sua, é grátis pra Android... link na bio!"
+ },
+ "voice_dir": "narracao/008-marca"
+}
