@@ -1,0 +1,150 @@
+{
+ "hook": "Técnico sem fama... na Inglaterra?",
+ "seed": 7,
+ "music": "music.wav",
+ "voz": "en-US-BrianMultilingualNeural",
+ "vel": "+0%",
+ "scenes": [
+  {
+   "img": "/home/claude/vid/wre/m08_live27.png",
+   "from": [
+    0,
+    0,
+    1120,
+    1004
+   ],
+   "to": [
+    700,
+    280,
+    820,
+    740
+   ],
+   "tag": "CHAMPIONSHIP",
+   "title": "Gol do Wrexham!",
+   "caption": "1 a 0 no Lincoln City, aos 44 do primeiro tempo.",
+   "say": "Olha isso... gol do Wrexham, aos quarenta e quatro do primeiro tempo. E o técnico... sou eu."
+  },
+  {
+   "img": "/home/claude/vid/wre/m01_modo.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    640,
+    90,
+    640,
+    650
+   ],
+   "tag": "INÍCIO DE CARREIRA",
+   "title": "Sem fama e sem dinheiro",
+   "caption": "Qualquer clube do mundo, de qualquer divisão.",
+   "say": "Comecei do zero... técnico em início de carreira, sem fama e sem dinheiro."
+  },
+  {
+   "img": "/home/claude/vid/wre/m02_clubes.png",
+   "from": [
+    0,
+    160,
+    1920,
+    920
+   ],
+   "to": [
+    20,
+    580,
+    580,
+    520
+   ],
+   "tag": "INGLATERRA",
+   "title": "Peguei o Wrexham",
+   "caption": "Segunda divisão inglesa: a Championship.",
+   "say": "Aí eu pensei... vou pra Inglaterra. Segunda divisão... e peguei o Wrexham."
+  },
+  {
+   "img": "/home/claude/vid/wre/m04_pretemp.png",
+   "from": [
+    810,
+    0,
+    1110,
+    1000
+   ],
+   "to": [
+    825,
+    200,
+    1090,
+    880
+   ],
+   "tag": "PRÉ-TEMPORADA",
+   "title": "Primeira decisão",
+   "caption": "Torneio de pré-temporada: três amistosos e mais entrosamento.",
+   "say": "Primeira decisão: pré-temporada. Fui no torneio de amistosos, pra dar entrosamento."
+  },
+  {
+   "img": "/home/claude/vid/wre/m06_aux2.png",
+   "from": [
+    810,
+    0,
+    1110,
+    1000
+   ],
+   "to": [
+    830,
+    170,
+    1080,
+    900
+   ],
+   "tag": "AUXILIAR TÉCNICO",
+   "title": "Plano de jogo montado",
+   "caption": "Lateral lento e zaga fraca pelo alto: aplicado.",
+   "say": "Antes da estreia, o auxiliar estudou o Lincoln City... e eu apliquei tudo."
+  },
+  {
+   "img": "/home/claude/vid/wre/m08_live10.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    250,
+    250,
+    900,
+    810
+   ],
+   "tag": "AO VIVO EM 3D",
+   "title": "Pressão desde o início",
+   "caption": "Wrexham pressiona, o adversário está acuado.",
+   "say": "Bola rolando... e o time entrou pressionando, do jeitinho que o auxiliar falou."
+  },
+  {
+   "img": "/home/claude/vid/wre/m08_live29.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    830,
+    0,
+    1000,
+    900
+   ],
+   "tag": "INTERVALO",
+   "title": "E agora, professor?",
+   "caption": "Elogiar, cobrar, acalmar ou motivar o time?",
+   "say": "Um a zero no intervalo. E agora... o que você falaria pro time no vestiário?"
+  }
+ ],
+ "end": {
+  "title": "Prancheta grátis",
+  "caption": "Carreira de técnico em qualquer país · Android",
+  "button": "BAIXE GRÁTIS · LINK NA BIO",
+  "dur": 4.5,
+  "say": "Se quiser testar, é grátis pra Android... link na bio!"
+ },
+ "voice_dir": "narracao/007-wrexham"
+}
