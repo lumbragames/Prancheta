@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+Aí veio o empresário... duzentos e cinco mil por semana. E na minha folha só cabiam cento e trinta e dois.
