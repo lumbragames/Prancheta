@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+E aos setenta e dois... Juan Mendes, lateral de dezenove anos, fez o segundo.
