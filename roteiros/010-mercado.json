@@ -1,0 +1,38 @@
+{
+ "hook": "Tentei trazer o Hulk pro Sport...",
+ "seed": 10,
+ "music": "music.wav",
+ "voz": "en-US-BrianMultilingualNeural",
+ "vel": "+0%",
+ "scenes": [
+  {"img": "/home/claude/vid/shots/n_sign2.png", "from": [0,0,1920,1080], "to": [60,120,960,900],
+   "tag": "MERCADO", "title": "VETADO", "caption": "A proposta pelo Hulk travou na diretoria do Sport.",
+   "say": "Eu tentei contratar o Hulk de quarenta anos pro Sport... e olha no que deu."},
+  {"img": "/home/claude/vid/shots/q_ficha.png", "from": [700,0,1220,1080], "to": [820,0,1100,1000],
+   "tag": "SPORT · SÉRIE B", "title": "O alvo: Hulk, 76", "caption": "Atacante do Atlético-MG, valor de R$ 5,3 mi. Caixa do Sport: R$ 14,8 mi.",
+   "say": "Peguei o Sport na Série B, com quase quinze milhões no caixa... e fui direto atrás dele."},
+  {"img": "/home/claude/vid/shots/q_clubeok.png", "from": [0,0,1920,1080], "to": [980,0,940,860],
+   "tag": "SALA DE NEGOCIAÇÃO", "title": "Galo pediu R$ 7,6 mi", "caption": "Ofereci R$ 5,3 mi. Recusaram. Paguei o que pediram.",
+   "say": "Ofereci cinco vírgula três milhões. O Galo recusou e pediu sete e seis... beleza, paguei."},
+  {"img": "/home/claude/vid/shots/q_clubeok.png", "from": [0,0,1920,1080], "to": [120,160,900,820],
+   "tag": "EMPRESÁRIO", "title": "R$ 205 mil por semana", "caption": "Clube de acordo. Agora o salário... e no teto da folha só cabiam R$ 132 mil.",
+   "say": "Aí veio o empresário... duzentos e cinco mil por semana. E na minha folha só cabiam cento e trinta e dois."},
+  {"img": "/home/claude/vid/shots/n_sign2.png", "from": [0,0,1920,1080], "to": [1000,600,900,480],
+   "tag": "DIRETORIA", "title": "Estourou o teto", "caption": "\"A diretoria não aprova: estoura o teto salarial.\"",
+   "say": "Arrisquei mesmo assim... e a diretoria vetou na hora. Fim do sonho."},
+  {"img": "/home/claude/vid/shots/d_sign2.png", "from": [0,0,1920,1080], "to": [1000,300,920,780],
+   "tag": "PLANO B", "title": "Deyverson, do Fortaleza", "caption": "R$ 2,9 mi pro rival da Série B. Ofereci R$ 34 mil, R$ 37 mil... e fechei em R$ 40 mil.",
+   "say": "Então plano B... fui buscar o Deyverson no Fortaleza, rival da Série B. E fui subindo o salário até ele aceitar."},
+  {"img": "/home/claude/vid/shots/d_apres2.png", "from": [0,0,1920,1080], "to": [360,60,1480,1000],
+   "tag": "REFORÇO CONFIRMADO", "title": "Camisa 10 do Sport", "caption": "Deyverson, 35 anos, geral 70. Contrato até 2027.",
+   "say": "Assinado! Camisa dez do Sport. Agora eu quero ver ele fazer gol no ex-time."}
+ ],
+ "end": {
+  "title": "Prancheta grátis",
+  "caption": "Negocie no mercado com qualquer clube · Android",
+  "button": "BAIXE GRÁTIS · LINK NA BIO",
+  "dur": 4.5,
+  "say": "Se quiser montar o seu time também, é grátis pra Android... link na bio!"
+ },
+ "voice_dir": "narracao/010-mercado"
+}
