@@ -1,0 +1,150 @@
+{
+ "hook": "Virei técnico de uma SELEÇÃO...",
+ "seed": 11,
+ "music": "music.wav",
+ "voz": "en-US-BrianMultilingualNeural",
+ "vel": "+0%",
+ "scenes": [
+  {
+   "img": "/home/claude/vid/shots/m_convite.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    830,
+    0,
+    1090,
+    990
+   ],
+   "tag": "SELEÇÕES",
+   "title": "Convite da Áustria",
+   "caption": "R$ 70 mil por semana, e dá pra acumular com o clube.",
+   "say": "Eu treino o Vasco... e do nada chegou um convite pra treinar uma seleção. A Áustria!"
+  },
+  {
+   "img": "/home/claude/vid/shots/m_carioca.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    830,
+    0,
+    1090,
+    990
+   ],
+   "tag": "VASCO",
+   "title": "Campeão carioca",
+   "caption": "Título com o Vasco: reputação subiu para 60.",
+   "say": "Tudo porque eu fui campeão carioca com o Vasco... e minha reputação subiu."
+  },
+  {
+   "img": "/home/claude/vid/shots/nat1.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    0,
+    90,
+    1300,
+    1000
+   ],
+   "tag": "CONVOCAÇÃO",
+   "title": "23 convocados",
+   "caption": "Aceitei sem largar o Vasco e montei a minha lista.",
+   "say": "Aceitei na hora, sem largar o clube... e fiz minha primeira convocação."
+  },
+  {
+   "img": "/home/claude/vid/shots/prematch.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    830,
+    0,
+    1090,
+    990
+   ],
+   "tag": "ESTREIA",
+   "title": "Logo a Itália",
+   "caption": "Bastoni 86, Barella 86, Dimarco e Tonali 85.",
+   "say": "E a estreia foi contra quem? A Itália... com Bastoni e Barella."
+  },
+  {
+   "img": "/home/claude/vid/shots/L_21.png",
+   "from": [
+    0,
+    0,
+    1920,
+    860
+   ],
+   "to": [
+    500,
+    0,
+    1200,
+    860
+   ],
+   "tag": "ELIMINATÓRIAS",
+   "title": "2 a 0 no 1º tempo",
+   "caption": "Gol aos 2' e gol do Bastoni aos 28'.",
+   "say": "Dois minutos... gol deles. Aos vinte e oito, o Bastoni. Dois a zero."
+  },
+  {
+   "img": "/home/claude/vid/shots/L_ht.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    830,
+    0,
+    1090,
+    990
+   ],
+   "tag": "VESTIÁRIO",
+   "title": "Hora de motivar",
+   "caption": "Finalizações 5 a 1 e 76% de posse pra eles.",
+   "say": "No intervalo eu motivei o time... e no segundo tempo a gente acertou a trave!"
+  },
+  {
+   "img": "/home/claude/vid/shots/L_resumo.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    860,
+    0,
+    1040,
+    950
+   ],
+   "tag": "FIM DE JOGO",
+   "title": "Itália 3x0 Áustria",
+   "caption": "Confiança da federação: 64%. Ainda tô no cargo!",
+   "say": "Mas acabou três a zero. Estreia pra esquecer... ainda bem que a federação não me demitiu."
+  }
+ ],
+ "end": {
+  "title": "Prancheta grátis",
+  "caption": "Treine clube e seleção ao mesmo tempo · Android",
+  "button": "BAIXE GRÁTIS · LINK NA BIO",
+  "dur": 4.5,
+  "say": "Se quiser comandar uma seleção também, é grátis pra Android... link na bio!"
+ },
+ "voice_dir": "narracao/011-austria"
+}
