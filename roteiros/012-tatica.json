@@ -1,0 +1,150 @@
+{
+ "hook": "Coloquei o time TODO no ataque...",
+ "seed": 12,
+ "music": "music.wav",
+ "voz": "en-US-BrianMultilingualNeural",
+ "vel": "+0%",
+ "scenes": [
+  {
+   "img": "/home/claude/vid/shots/g_allin.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    0,
+    170,
+    900,
+    810
+   ],
+   "tag": "TÁTICA",
+   "title": "Tudo no ataque",
+   "caption": "Ataque 80, defesa 68. O jogo avisa: deixa espaço atrás.",
+   "say": "E se eu colocasse o Grêmio inteiro no ataque? Mentalidade ofensiva, pressão alta... linha lá em cima."
+  },
+  {
+   "img": "/home/claude/vid/shots/g_343.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    60,
+    240,
+    1100,
+    990
+   ],
+   "tag": "FORMAÇÃO",
+   "title": "3-4-3",
+   "caption": "São 15 formações pra escolher.",
+   "say": "Ainda mudei pro três, quatro, três. Três zagueiros... e três atacantes."
+  },
+  {
+   "img": "/home/claude/vid/shots/g_gol3.png",
+   "from": [
+    0,
+    0,
+    860,
+    780
+   ],
+   "to": [
+    100,
+    0,
+    800,
+    720
+   ],
+   "tag": "GAUCHÃO",
+   "title": "2 a 0 em 12 minutos",
+   "caption": "Cristaldo aos 9', Wagner Leonardo aos 12'.",
+   "say": "Estreia no Gauchão, fora de casa... gol do Cristaldo. Logo depois, Leonardo. Dois a zero!"
+  },
+  {
+   "img": "/home/claude/vid/shots/g_gol17.png",
+   "from": [
+    0,
+    0,
+    860,
+    780
+   ],
+   "to": [
+    150,
+    0,
+    800,
+    720
+   ],
+   "tag": "CONTRA-ATAQUE",
+   "title": "O preço da linha alta",
+   "caption": "Ruan Cunha diminuiu aos 18'.",
+   "say": "Só que o jogo tinha avisado... eles acharam o espaço atrás e diminuíram."
+  },
+  {
+   "img": "/home/claude/vid/shots/g_ht.png",
+   "from": [
+    600,
+    0,
+    1320,
+    1080
+   ],
+   "to": [
+    740,
+    0,
+    1180,
+    1060
+   ],
+   "tag": "VESTIÁRIO",
+   "title": "Recuar ou insistir?",
+   "caption": "No intervalo dá pra conversar, mudar tática e substituir.",
+   "say": "No vestiário eu podia mudar tudo. Mas não... mandei motivar e segui no ataque."
+  },
+  {
+   "img": "/home/claude/vid/shots/g_gol30.png",
+   "from": [
+    420,
+    0,
+    760,
+    690
+   ],
+   "to": [
+    560,
+    20,
+    700,
+    630
+   ],
+   "tag": "2º TEMPO",
+   "title": "3 gols no fim",
+   "caption": "Braithwaite 78', Amuzu 79', João Pedro 90' com VAR.",
+   "say": "E aí que vem a melhor parte... Braithwaite, Amuzu, e no fim o João Pedro, confirmado pelo VAR."
+  },
+  {
+   "img": "/home/claude/vid/shots/g_resumo.png",
+   "from": [
+    810,
+    0,
+    1110,
+    1000
+   ],
+   "to": [
+    830,
+    80,
+    1060,
+    960
+   ],
+   "tag": "FIM DE JOGO",
+   "title": "Guarany 1x5 Grêmio",
+   "caption": "10 finalizações contra 1. Braithwaite nota 8.8.",
+   "say": "Cinco a um! Dez finalizações contra uma... e o Braithwaite foi o melhor do meu time."
+  }
+ ],
+ "end": {
+  "title": "Prancheta grátis",
+  "caption": "Monte a sua tática · Android",
+  "button": "BAIXE GRÁTIS · LINK NA BIO",
+  "dur": 4.5,
+  "say": "Se quiser testar a sua tática maluca, é grátis pra Android... link na bio!"
+ },
+ "voice_dir": "narracao/012-tatica"
+}
