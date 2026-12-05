@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+Aceitei na hora, sem largar o clube... e fiz minha primeira convocação.
