@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+Só que o jogo tinha avisado... eles acharam o espaço atrás e diminuíram.
