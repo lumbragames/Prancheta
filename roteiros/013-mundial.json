@@ -1,0 +1,169 @@
+{
+ "hook": "Levei o Flamengo pro Mundial...",
+ "seed": 13,
+ "music": "music.wav",
+ "voz": "en-US-BrianMultilingualNeural",
+ "vel": "+0%",
+ "scenes": [
+  {
+   "img": "/home/claude/vid/shots/qf_md1.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    500,
+    320,
+    920,
+    560
+   ],
+   "tag": "MUNDIAL DE CLUBES",
+   "title": "Perdeu, tá fora",
+   "caption": "Quartas de final: Flamengo x Cruzeiro.",
+   "say": "Levei o Flamengo pro Mundial de Clubes... e logo de cara: o Cruzeiro."
+  },
+  {
+   "img": "/home/claude/vid/shots/m_pre1.png",
+   "from": [
+    810,
+    0,
+    1110,
+    1080
+   ],
+   "to": [
+    830,
+    380,
+    1080,
+    520
+   ],
+   "tag": "AUXILIAR TÉCNICO",
+   "title": "Varie a formação!",
+   "caption": "Eles estudaram o meu 4-3-3.",
+   "say": "Meu auxiliar avisou: varia a formação, eles te estudaram. E eu? Não mudei nada."
+  },
+  {
+   "img": "/home/claude/vid/shots/qf_half.png",
+   "from": [
+    810,
+    0,
+    1110,
+    1080
+   ],
+   "to": [
+    810,
+    0,
+    1110,
+    560
+   ],
+   "tag": "INTERVALO",
+   "title": "0 a 0",
+   "caption": "4 finalizações a 0... e nada de gol.",
+   "say": "Primeiro tempo: quatro chutes a zero... e nada de gol."
+  },
+  {
+   "img": "/home/claude/vid/shots/qf_g2_a.png",
+   "from": [
+    0,
+    0,
+    1400,
+    840
+   ],
+   "to": [
+    150,
+    60,
+    1000,
+    640
+   ],
+   "tag": "2º TEMPO",
+   "title": "Gol do Saúl!",
+   "caption": "Flamengo 1x0 aos 47'.",
+   "say": "Voltou do intervalo... gol do Saúl! Um a zero no Mundial!"
+  },
+  {
+   "img": "/home/claude/vid/shots/qf_g3_a.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    300,
+    0,
+    1200,
+    1080
+   ],
+   "tag": "73'",
+   "title": "Ignorei as trocas",
+   "caption": "O jogo sugeriu 3 substituições. Lucas Romero empatou.",
+   "say": "Aí o jogo me sugeriu três trocas. Ignorei. E o Lucas Romero empatou."
+  },
+  {
+   "img": "/home/claude/vid/shots/qf_g4_a.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    200,
+    0,
+    1300,
+    1080
+   ],
+   "tag": "78'",
+   "title": "Virou...",
+   "caption": "Kaio Jorge, artilheiro do Cruzeiro.",
+   "say": "Cinco minutos depois... Kaio Jorge, o artilheiro deles. Virou."
+  },
+  {
+   "img": "/home/claude/vid/shots/qf_sum1.png",
+   "from": [
+    810,
+    0,
+    1110,
+    1080
+   ],
+   "to": [
+    830,
+    0,
+    1080,
+    660
+   ],
+   "tag": "FIM DE JOGO",
+   "title": "Flamengo 1x2 Cruzeiro",
+   "caption": "Eliminado nas quartas do Mundial.",
+   "say": "Um a dois. Fora do Mundial nas quartas... de virada."
+  },
+  {
+   "img": "/home/claude/vid/shots/mun1.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    0,
+    330,
+    820,
+    750
+   ],
+   "tag": "SEMIFINAL",
+   "title": "Cruzeiro x Real Madrid",
+   "caption": "Bayern x Al-Hilal do outro lado.",
+   "say": "E o Cruzeiro? Foi pegar o Real Madrid na semi. Lição: escuta o auxiliar."
+  }
+ ],
+ "end": {
+  "title": "Prancheta grátis",
+  "caption": "Mundial de Clubes todo ano · Android",
+  "button": "BAIXE GRÁTIS · LINK NA BIO",
+  "dur": 4.5,
+  "say": "Acha que faria melhor? É grátis pra Android... link na bio!"
+ },
+ "voice_dir": "narracao/013-mundial"
+}
