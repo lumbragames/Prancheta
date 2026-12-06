@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+Dez jogos, nove vitórias... e o dinheiro entrando.

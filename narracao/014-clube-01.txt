@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+Eu treinava o Flamengo... mas eu queria ter um time MEU.

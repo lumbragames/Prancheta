@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+Então o plano foi simples... guardar o salário de técnico.

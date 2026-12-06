@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+Pra fundar um clube do zero: um milhão e meio. Na minha conta? Duzentos e quarenta mil.
