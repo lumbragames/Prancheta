@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+Voltou do intervalo... gol do Saúl! Um a zero no Mundial!
