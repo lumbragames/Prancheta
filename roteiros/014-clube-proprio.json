@@ -1,0 +1,169 @@
+{
+ "hook": "Fundei meu PRÓPRIO clube...",
+ "seed": 14,
+ "music": "music.wav",
+ "voz": "en-US-BrianMultilingualNeural",
+ "vel": "+0%",
+ "scenes": [
+  {
+   "img": "/home/claude/vid/shots/f5.png",
+   "from": [
+    810,
+    0,
+    1110,
+    1080
+   ],
+   "to": [
+    840,
+    40,
+    1060,
+    800
+   ],
+   "tag": "FUNDAR CLUBE",
+   "title": "Prancheta FC",
+   "caption": "Nome, sigla, cidade e cores: você escolhe.",
+   "say": "Eu treinava o Flamengo... mas eu queria ter um time MEU."
+  },
+  {
+   "img": "/home/claude/vid/shots/f0.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    1360,
+    150,
+    560,
+    500
+   ],
+   "tag": "O PROBLEMA",
+   "title": "Custa R$ 1,5 mi",
+   "caption": "Na minha conta: só R$ 240 mil.",
+   "say": "Pra fundar um clube do zero: um milhão e meio. Na minha conta? Duzentos e quarenta mil."
+  },
+  {
+   "img": "/home/claude/vid/shots/c1.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    20,
+    180,
+    820,
+    740
+   ],
+   "tag": "O PLANO",
+   "title": "Guardar o salário",
+   "caption": "Técnico do Flamengo: R$ 254 mil por semana.",
+   "say": "Então o plano foi simples... guardar o salário de técnico."
+  },
+  {
+   "img": "/home/claude/vid/shots/s1.png",
+   "from": [
+    500,
+    90,
+    920,
+    900
+   ],
+   "to": [
+    520,
+    300,
+    880,
+    780
+   ],
+   "tag": "SIMULAR PERÍODO",
+   "title": "9 vitórias em 10",
+   "caption": "E o dinheiro entrando na conta.",
+   "say": "Dez jogos, nove vitórias... e o dinheiro entrando."
+  },
+  {
+   "img": "/home/claude/vid/shots/f7.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    20,
+    360,
+    1000,
+    880
+   ],
+   "tag": "FUNDADO!",
+   "title": "Direto pra várzea",
+   "caption": "Começa na Liga Amadora. Campeão sobe pra Série D.",
+   "say": "Quinze jogos depois, bateu o milhão e meio. Nasceu o Prancheta FC... direto pra várzea."
+  },
+  {
+   "img": "/home/claude/vid/shots/p1.png",
+   "from": [
+    1480,
+    110,
+    440,
+    400
+   ],
+   "to": [
+    0,
+    110,
+    960,
+    860
+   ],
+   "tag": "PAINEL DO PRESIDENTE",
+   "title": "Caixa: R$ 0",
+   "caption": "Técnico com reputação 5... e R$ 12 mil no meu bolso.",
+   "say": "E aí veio a real: caixa zerado, técnico com reputação cinco... e sobrou doze mil no meu bolso."
+  },
+  {
+   "img": "/home/claude/vid/shots/p2.png",
+   "from": [
+    960,
+    0,
+    960,
+    860
+   ],
+   "to": [
+    1440,
+    60,
+    470,
+    420
+   ],
+   "tag": "INGRESSO",
+   "title": "577 torcedores",
+   "caption": "Público estimado: 29% do estádio.",
+   "say": "Público estimado? Quinhentas e setenta e sete pessoas."
+  },
+  {
+   "img": "/home/claude/vid/shots/k2.png",
+   "from": [
+    810,
+    0,
+    1110,
+    1080
+   ],
+   "to": [
+    820,
+    60,
+    380,
+    420
+   ],
+   "tag": "UNIFORME",
+   "title": "Preto e amarelo",
+   "caption": "O dono escolhe modelo e cores da camisa.",
+   "say": "Mas o uniforme ficou lindo... e se for campeão da várzea, sobe pra Série D."
+  }
+ ],
+ "end": {
+  "title": "Prancheta grátis",
+  "caption": "Funde o seu clube · Android",
+  "button": "BAIXE GRÁTIS · LINK NA BIO",
+  "dur": 4.5,
+  "say": "Quer fundar o seu? É grátis pra Android... link na bio!"
+ },
+ "voice_dir": "narracao/014-clube"
+}
