@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+Trinta e cinco minutos... Gabriel Sara! Um a zero!

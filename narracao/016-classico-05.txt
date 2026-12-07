@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+No intervalo eu fui de motivar: é agora, deixem tudo em campo!
