@@ -1,0 +1,169 @@
+{
+ "hook": "Provoquei o rival na coletiva...",
+ "seed": 16,
+ "music": "music.wav",
+ "voz": "en-US-BrianMultilingualNeural",
+ "vel": "+0%",
+ "scenes": [
+  {
+   "img": "/home/claude/vid/shots/k1.png",
+   "from": [
+    0,
+    150,
+    960,
+    870
+   ],
+   "to": [
+    20,
+    330,
+    900,
+    810
+   ],
+   "tag": "GALATASARAY · TURQUIA",
+   "title": "Coletiva pré-clássico",
+   "caption": "“O Fenerbahçe disse que é favorito...”",
+   "say": "Peguei o Galatasaray na Turquia... e antes do clássico a repórter solta: o Fenerbahçe se acha favorito."
+  },
+  {
+   "img": "/home/claude/vid/shots/k2.png",
+   "from": [
+    940,
+    330,
+    980,
+    890
+   ],
+   "to": [
+    950,
+    360,
+    960,
+    870
+   ],
+   "tag": "PROVOCADOR",
+   "title": "Sem medo de ninguém",
+   "caption": "Virou manchete: “irrita rivais”.",
+   "say": "Aí eu não aguentei... respeito todo mundo, mas não tenho medo de ninguém. Virou manchete!"
+  },
+  {
+   "img": "/home/claude/vid/shots/k3.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    460,
+    330,
+    1000,
+    620
+   ],
+   "tag": "SÜPER LIG · 2ª RODADA",
+   "title": "Dia de clássico",
+   "caption": "46.276 torcedores no estádio.",
+   "say": "Quarenta e seis mil no estádio... agora tinha que ganhar, né?"
+  },
+  {
+   "img": "/home/claude/vid/shots/k4.png",
+   "from": [
+    0,
+    0,
+    1920,
+    960
+   ],
+   "to": [
+    300,
+    0,
+    1300,
+    800
+   ],
+   "tag": "AO VIVO EM 3D",
+   "title": "GOL! 1 x 0",
+   "caption": "Gabriel Sara, 35'",
+   "say": "Trinta e cinco minutos... Gabriel Sara! Um a zero!"
+  },
+  {
+   "img": "/home/claude/vid/shots/k5.png",
+   "from": [
+    808,
+    0,
+    1112,
+    1000
+   ],
+   "to": [
+    836,
+    80,
+    1010,
+    900
+   ],
+   "tag": "VESTIÁRIO",
+   "title": "Motivar o time",
+   "caption": "“É agora! Deixem tudo em campo!”",
+   "say": "No intervalo eu fui de motivar: é agora, deixem tudo em campo!"
+  },
+  {
+   "img": "/home/claude/vid/shots/k6.png",
+   "from": [
+    0,
+    0,
+    840,
+    760
+   ],
+   "to": [
+    480,
+    0,
+    840,
+    760
+   ],
+   "tag": "SEGUNDO TEMPO",
+   "title": "3 x 0!",
+   "caption": "Gündoğan 74' · Sané 76'",
+   "say": "E no segundo tempo... Gündoğan, depois Sané! Três a zero!"
+  },
+  {
+   "img": "/home/claude/vid/shots/k7.png",
+   "from": [
+    830,
+    40,
+    1080,
+    980
+   ],
+   "to": [
+    830,
+    90,
+    1060,
+    960
+   ],
+   "tag": "FIM DE JOGO",
+   "title": "9 x 3 em finalizações",
+   "caption": "O Fenerbahçe não acertou o gol.",
+   "say": "Nove finalizações contra três... e eles não acertaram nenhuma no gol."
+  },
+  {
+   "img": "/home/claude/vid/shots/k8.png",
+   "from": [
+    1100,
+    560,
+    820,
+    500
+   ],
+   "to": [
+    1505,
+    590,
+    400,
+    365
+   ],
+   "tag": "CLASSIFICAÇÃO",
+   "title": "Líder da Süper Lig",
+   "caption": "Duas vitórias em dois jogos.",
+   "say": "Resultado? Líder da liga turca. Falei que não tinha medo, né?"
+  }
+ ],
+ "end": {
+  "title": "Prancheta grátis",
+  "caption": "Clássicos, coletivas e 3D · Android",
+  "button": "BAIXE GRÁTIS · LINK NA BIO",
+  "dur": 4.5,
+  "say": "Quer provocar o seu rival? É grátis pra Android, link na bio!"
+ },
+ "voice_dir": "narracao/016-classico"
+}
