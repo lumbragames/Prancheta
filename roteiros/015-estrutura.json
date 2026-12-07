@@ -1,0 +1,169 @@
+{
+ "hook": "A diretoria me disse NÃO...",
+ "seed": 15,
+ "music": "music.wav",
+ "voz": "en-US-BrianMultilingualNeural",
+ "vel": "+0%",
+ "scenes": [
+  {
+   "img": "/home/claude/vid/shots/d1.png",
+   "from": [
+    380,
+    0,
+    1160,
+    1045
+   ],
+   "to": [
+    560,
+    0,
+    800,
+    720
+   ],
+   "tag": "CORITIBA · SÉRIE A",
+   "title": "Pedido negado",
+   "caption": "Pedi um CT novo à diretoria...",
+   "say": "Pedi um CT novo pra diretoria do Coritiba... olha a resposta."
+  },
+  {
+   "img": "/home/claude/vid/shots/c1.png",
+   "from": [
+    0,
+    160,
+    960,
+    864
+   ],
+   "to": [
+    0,
+    170,
+    960,
+    600
+   ],
+   "tag": "DIRETORIA",
+   "title": "Diretoria formadora",
+   "caption": "Meta da temporada: evitar o rebaixamento.",
+   "say": "A meta é não cair... e a diretoria só pensa na base."
+  },
+  {
+   "img": "/home/claude/vid/shots/c2.png",
+   "from": [
+    0,
+    160,
+    1280,
+    1152
+   ],
+   "to": [
+    0,
+    220,
+    660,
+    400
+   ],
+   "tag": "ESTRUTURA",
+   "title": "CT: R$ 30 mi",
+   "caption": "No caixa do clube: R$ 16,1 mi.",
+   "say": "O CT novo custava trinta milhões. No caixa? Dezesseis. É... eu sei."
+  },
+  {
+   "img": "/home/claude/vid/shots/d2.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    520,
+    380,
+    880,
+    600
+   ],
+   "tag": "PLANO B",
+   "title": "Aprovado!",
+   "caption": "Rede de observação: R$ 6,6 mi, pronta em 10 semanas.",
+   "say": "Então pedi algo mais barato: rede de observação... aprovado!"
+  },
+  {
+   "img": "/home/claude/vid/shots/e3.png",
+   "from": [
+    0,
+    160,
+    1280,
+    1152
+   ],
+   "to": [
+    0,
+    430,
+    660,
+    300
+   ],
+   "tag": "COMISSÃO TÉCNICA",
+   "title": "Analista 15/20",
+   "caption": "Estuda o adversário: relatório antes de cada jogo.",
+   "say": "Aí contratei um analista de desempenho, nota quinze de vinte, pra estudar os adversários."
+  },
+  {
+   "img": "/home/claude/vid/shots/f1.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    520,
+    380,
+    880,
+    600
+   ],
+   "tag": "VERBA",
+   "title": "+R$ 20,6 mi",
+   "caption": "A diretoria liberou verba para reforços.",
+   "say": "Aí pedi verba pra reforço... e liberaram vinte vírgula seis milhões!"
+  },
+  {
+   "img": "/home/claude/vid/shots/f3.png",
+   "from": [
+    960,
+    170,
+    960,
+    864
+   ],
+   "to": [
+    980,
+    180,
+    320,
+    288
+   ],
+   "tag": "FINANÇAS",
+   "title": "Caixa: R$ 30,1 mi",
+   "caption": "E o CT custa R$ 30 mi...",
+   "say": "O caixa foi pra trinta vírgula um. O CT custa trinta. Pedi de novo, né..."
+  },
+  {
+   "img": "/home/claude/vid/shots/g1.png",
+   "from": [
+    380,
+    0,
+    1160,
+    1045
+   ],
+   "to": [
+    560,
+    0,
+    800,
+    720
+   ],
+   "tag": "DE NOVO?!",
+   "title": "Negou de novo",
+   "caption": "Agora é ganhar jogo pra subir a confiança.",
+   "say": "E negaram DE NOVO! Agora é ganhar jogo pra diretoria confiar em mim."
+  }
+ ],
+ "end": {
+  "title": "Prancheta grátis",
+  "caption": "Convença a sua diretoria · Android",
+  "button": "BAIXE GRÁTIS · LINK NA BIO",
+  "dur": 4.5,
+  "say": "Quer convencer a sua? É grátis pra Android, link na bio!"
+ },
+ "voice_dir": "narracao/015-estrutura"
+}
