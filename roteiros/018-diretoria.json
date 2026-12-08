@@ -1,0 +1,150 @@
+{
+ "hook": "Essa diretoria demite rápido...",
+ "seed": 18,
+ "music": "music.wav",
+ "voz": "en-US-BrianMultilingualNeural",
+ "vel": "+0%",
+ "scenes": [
+  {
+   "img": "/home/claude/vid/shots/c_dir.png",
+   "from": [
+    0,
+    100,
+    960,
+    865
+   ],
+   "to": [
+    20,
+    160,
+    700,
+    630
+   ],
+   "tag": "MANCHESTER UNITED",
+   "title": "Diretoria impaciente",
+   "caption": "Demite abaixo de 22% de confiança",
+   "say": "Peguei o Manchester United... mas a diretoria é impaciente. Caiu abaixo de vinte e dois de confiança... tô na rua."
+  },
+  {
+   "img": "/home/claude/vid/shots/c_dir.png",
+   "from": [
+    0,
+    150,
+    960,
+    865
+   ],
+   "to": [
+    20,
+    370,
+    640,
+    576
+   ],
+   "tag": "METAS",
+   "title": "Meio de tabela",
+   "caption": "E nunca 6 jogos seguidos sem vencer",
+   "say": "A meta era meio de tabela... e nunca passar seis jogos sem vencer. Parece fácil, né?"
+  },
+  {
+   "img": "/home/claude/vid/shots/d_sim1.png",
+   "from": [
+    490,
+    90,
+    940,
+    846
+   ],
+   "to": [
+    520,
+    220,
+    880,
+    792
+   ],
+   "tag": "PRIMEIROS 9 JOGOS",
+   "title": "Invicto!",
+   "caption": "7 vitórias · 2 empates · 0 derrotas",
+   "say": "Primeiros nove jogos... sete vitórias e dois empates. Ganhei da Juventus, do Arsenal e do City!"
+  },
+  {
+   "img": "/home/claude/vid/shots/d_sim2.png",
+   "from": [
+    490,
+    90,
+    940,
+    846
+   ],
+   "to": [
+    520,
+    220,
+    620,
+    558
+   ],
+   "tag": "NEM TUDO FOI FESTA",
+   "title": "0 x 5",
+   "caption": "Aston Villa",
+   "say": "Mas nem tudo foi festa... tomei de cinco do Aston Villa. Cinco!"
+  },
+  {
+   "img": "/home/claude/vid/shots/e_carr.png",
+   "from": [
+    1380,
+    170,
+    530,
+    477
+   ],
+   "to": [
+    1395,
+    215,
+    500,
+    450
+   ],
+   "tag": "FIM DA TEMPORADA",
+   "title": "102 gols",
+   "caption": "49 jogos · 29V 11E 9D",
+   "say": "Fechei a temporada com quarenta e nove jogos, vinte e nove vitórias... e cento e dois gols."
+  },
+  {
+   "img": "/home/claude/vid/shots/e_temp.png",
+   "from": [
+    0,
+    170,
+    1000,
+    900
+   ],
+   "to": [
+    20,
+    180,
+    960,
+    864
+   ],
+   "tag": "TEMPORADA 2026",
+   "title": "Liverpool campeão",
+   "caption": "Eu fiquei em 2º",
+   "say": "O título ficou com o Liverpool... eu fiquei em segundo."
+  },
+  {
+   "img": "/home/claude/vid/shots/e_dir2.png",
+   "from": [
+    0,
+    100,
+    960,
+    865
+   ],
+   "to": [
+    20,
+    160,
+    700,
+    630
+   ],
+   "tag": "E A DIRETORIA?",
+   "title": "Confiança 100",
+   "caption": "Reputação: Elite nacional",
+   "say": "E a diretoria que demite rápido? Confiança cem. Agora o alvo é o Liverpool."
+  }
+ ],
+ "end": {
+  "title": "Prancheta grátis",
+  "caption": "Diretoria, Premier e carreira · Android",
+  "button": "BAIXE GRÁTIS · LINK NA BIO",
+  "dur": 4.5,
+  "say": "Quer encarar uma diretoria dessas? É grátis pra Android, link na bio!"
+ },
+ "voice_dir": "narracao/018-dir"
+}
