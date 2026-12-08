@@ -1,0 +1,169 @@
+{
+ "hook": "Perdi pro River... e jurei vingança",
+ "seed": 17,
+ "music": "music.wav",
+ "voz": "en-US-BrianMultilingualNeural",
+ "vel": "+0%",
+ "scenes": [
+  {
+   "img": "/home/claude/vid/shots/L_end2.png",
+   "from": [
+    830,
+    0,
+    1090,
+    980
+   ],
+   "to": [
+    880,
+    10,
+    960,
+    865
+   ],
+   "tag": "LIBERTADORES · 3ª RODADA",
+   "title": "Botafogo 0 x 2 River",
+   "caption": "Em casa. Doeu.",
+   "say": "Tomei dois a zero do River... dentro de casa, na Libertadores. Doeu."
+  },
+  {
+   "img": "/home/claude/vid/shots/RL00_pre.png",
+   "from": [
+    830,
+    0,
+    1090,
+    980
+   ],
+   "to": [
+    840,
+    150,
+    1000,
+    900
+   ],
+   "tag": "6ª RODADA · FORA DE CASA",
+   "title": "A revanche",
+   "caption": "Última rodada do grupo.",
+   "say": "Ganhei os dois jogos seguintes... e a última rodada era na casa deles."
+  },
+  {
+   "img": "/home/claude/vid/shots/RL_g3b.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    0,
+    0,
+    1150,
+    1035
+   ],
+   "tag": "AO VIVO EM 3D",
+   "title": "River 1 x 0",
+   "caption": "Ian Subiabre, 20'",
+   "say": "Vinte minutos... gol do River. Pensei: de novo não."
+  },
+  {
+   "img": "/home/claude/vid/shots/RL_ht1.png",
+   "from": [
+    810,
+    0,
+    1110,
+    1000
+   ],
+   "to": [
+    820,
+    40,
+    1000,
+    900
+   ],
+   "tag": "VESTIÁRIO",
+   "title": "Motivar o time",
+   "caption": "“É agora! Deixem tudo em campo!”",
+   "say": "No intervalo eu entrei no vestiário e fui de motivar... deixem tudo em campo!"
+  },
+  {
+   "img": "/home/claude/vid/shots/RL_g12b.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    0,
+    0,
+    1150,
+    1035
+   ],
+   "tag": "SEGUNDO TEMPO",
+   "title": "1 x 1!",
+   "caption": "Joaquín Correa, 57'",
+   "say": "Cinquenta e sete... Joaquín Correa! Empatou!"
+  },
+  {
+   "img": "/home/claude/vid/shots/RL_g16a.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    620,
+    60,
+    1100,
+    990
+   ],
+   "tag": "VIRADA",
+   "title": "River 1 x 2 Botafogo",
+   "caption": "Savarino, 65'",
+   "say": "E aos sessenta e cinco... Savarino! Virada na casa do River!"
+  },
+  {
+   "img": "/home/claude/vid/shots/RL_end2.png",
+   "from": [
+    830,
+    0,
+    1090,
+    980
+   ],
+   "to": [
+    880,
+    10,
+    960,
+    865
+   ],
+   "tag": "FIM DE JOGO",
+   "title": "Vingança feita",
+   "caption": "Melhor do time: Correa (8.4)",
+   "say": "Fim de jogo, dois a um. Correa melhor do time, nota oito e quatro."
+  },
+  {
+   "img": "/home/claude/vid/shots/F3_comp.png",
+   "from": [
+    0,
+    0,
+    1110,
+    1000
+   ],
+   "to": [
+    20,
+    20,
+    1070,
+    960
+   ],
+   "tag": "GRUPO C",
+   "title": "1º do grupo",
+   "caption": "Quartas contra o Independiente.",
+   "say": "E olha a tabela... primeiro do grupo, na frente do River. Agora é Independiente nas quartas."
+  }
+ ],
+ "end": {
+  "title": "Prancheta grátis",
+  "caption": "Libertadores, 3D e vestiário · Android",
+  "button": "BAIXE GRÁTIS · LINK NA BIO",
+  "dur": 4.5,
+  "say": "Quer viver a sua Libertadores? É grátis pra Android, link na bio!"
+ },
+ "voice_dir": "narracao/017-libertadores"
+}
