@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+A confiança da diretoria foi lá pra cem... e eu em segundo na Premier.
