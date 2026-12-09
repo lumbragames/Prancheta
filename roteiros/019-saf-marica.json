@@ -1,0 +1,150 @@
+{
+ "hook": "Comprei um clube com só 31%...",
+ "seed": 19,
+ "music": "music.wav",
+ "voz": "en-US-BrianMultilingualNeural",
+ "vel": "+0%",
+ "scenes": [
+  {
+   "img": "/home/claude/vid/shots/g_pres.png",
+   "from": [
+    0,
+    90,
+    1000,
+    900
+   ],
+   "to": [
+    20,
+    100,
+    600,
+    540
+   ],
+   "tag": "PRESIDENTE",
+   "title": "Comprei o Maricá",
+   "caption": "Com só 31% das ações",
+   "say": "Virei dono de um clube... com só trinta e um por cento dele."
+  },
+  {
+   "img": "/home/claude/vid/shots/b_marica.png",
+   "from": [
+    830,
+    0,
+    1080,
+    972
+   ],
+   "to": [
+    830,
+    330,
+    560,
+    504
+   ],
+   "tag": "COMPRAR SAF",
+   "title": "51% = R$ 2,1 mi",
+   "caption": "E eu tinha R$ 240 mil",
+   "say": "Técnico do Flamengo, fui olhar a Sáfe do Maricá. Cinquenta e um por cento: dois vírgula um milhão. Eu tinha duzentos e quarenta mil."
+  },
+  {
+   "img": "/home/claude/vid/shots/b_neg.png",
+   "from": [
+    0,
+    90,
+    960,
+    864
+   ],
+   "to": [
+    16,
+    280,
+    850,
+    765
+   ],
+   "tag": "PLANO",
+   "title": "Juntar salário",
+   "caption": "R$ 254 mil por semana no Flamengo",
+   "say": "O plano? Juntar salário. O Flamengo me paga duzentos e cinquenta e quatro mil por semana."
+  },
+  {
+   "img": "/home/claude/vid/shots/c_sim10.png",
+   "from": [
+    480,
+    90,
+    960,
+    864
+   ],
+   "to": [
+    520,
+    220,
+    880,
+    792
+   ],
+   "tag": "ENQUANTO ISSO",
+   "title": "9 vitórias",
+   "caption": "10 jogos · 0 derrotas",
+   "say": "Dez jogos depois... nove vitórias e a conta cheia."
+  },
+  {
+   "img": "/home/claude/vid/shots/e_marica31.png",
+   "from": [
+    830,
+    0,
+    1080,
+    972
+   ],
+   "to": [
+    830,
+    360,
+    600,
+    540
+   ],
+   "tag": "O TRUQUE",
+   "title": "31% + fundo parceiro",
+   "caption": "Você terá o controle do clube",
+   "say": "Aí vem o truque: um fundo parceiro. Eu com trinta e um, ele com trinta... e o controle é meu!"
+  },
+  {
+   "img": "/home/claude/vid/shots/g_meuclube.png",
+   "from": [
+    0,
+    90,
+    1000,
+    900
+   ],
+   "to": [
+    16,
+    690,
+    420,
+    378
+   ],
+   "tag": "NEGÓCIO FECHADO",
+   "title": "31% · controlador",
+   "caption": "Paguei R$ 1,3 mi · já vale R$ 1,6 mi",
+   "say": "Paguei um vírgula três milhão... e minha parte já vale um vírgula seis."
+  },
+  {
+   "img": "/home/claude/vid/shots/g_pres.png",
+   "from": [
+    0,
+    90,
+    1000,
+    900
+   ],
+   "to": [
+    16,
+    270,
+    500,
+    450
+   ],
+   "tag": "E AGORA?",
+   "title": "Eu mesmo vou treinar?",
+   "caption": "Flamengo ou Maricá?",
+   "say": "E agora tem esse botão: eu mesmo vou treinar. Largo o Flamengo? Comenta aí."
+  }
+ ],
+ "end": {
+  "title": "Prancheta grátis",
+  "caption": "SAF, carreira e negócios · Android",
+  "button": "BAIXE GRÁTIS · LINK NA BIO",
+  "dur": 4.5,
+  "say": "Se quiser testar, é grátis pra Android. Link na bio!"
+ },
+ "voice_dir": "narracao/019-safb"
+}
