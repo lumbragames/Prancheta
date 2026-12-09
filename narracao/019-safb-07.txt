@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+E agora tem esse botão: eu mesmo vou treinar. Largo o Flamengo? Comenta aí.

@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+Dez jogos depois... nove vitórias e a conta cheia.
