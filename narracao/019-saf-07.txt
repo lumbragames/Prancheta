@@ -1,3 +1,0 @@
-#voz=en-US-BrianMultilingualNeural
-#vel=+0%
-Agora olha esse botão... eu mesmo vou treinar. Largo o Flamengo pelo Maricá? Comenta aí.

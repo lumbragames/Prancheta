@@ -1,3 +1,0 @@
-#voz=en-US-BrianMultilingualNeural
-#vel=+0%
-Simulei dez jogos... nove vitórias, um empate, nenhuma derrota. E a conta foi enchendo.
