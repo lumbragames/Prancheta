@@ -1,0 +1,150 @@
+{
+ "hook": "Baixei o sócio pela metade...",
+ "seed": 20,
+ "music": "music.wav",
+ "voz": "en-US-BrianMultilingualNeural",
+ "vel": "+0%",
+ "scenes": [
+  {
+   "img": "/home/claude/vid/shots/j_estadio.png",
+   "from": [
+    0,
+    90,
+    1000,
+    900
+   ],
+   "to": [
+    40,
+    150,
+    900,
+    810
+   ],
+   "tag": "ESTÁDIO E TORCIDA",
+   "title": "Castelão lotado",
+   "caption": "57.000 lugares",
+   "say": "Cortei o preço do sócio pela metade... e olha o que a torcida fez."
+  },
+  {
+   "img": "/home/claude/vid/shots/b_estadio0.png",
+   "from": [
+    960,
+    90,
+    960,
+    864
+   ],
+   "to": [
+    970,
+    100,
+    700,
+    630
+   ],
+   "tag": "CEARÁ · SÉRIE B",
+   "title": "10.640 sócios",
+   "caption": "Mensalidade de R$ 30",
+   "say": "Peguei o Ceará na Série B. O sócio custava trinta reais... e tinha dez mil e seiscentos sócios."
+  },
+  {
+   "img": "/home/claude/vid/shots/b_estadio1.png",
+   "from": [
+    960,
+    90,
+    960,
+    864
+   ],
+   "to": [
+    985,
+    240,
+    920,
+    828
+   ],
+   "tag": "A LOUCURA",
+   "title": "R$ 15 · plano popular",
+   "caption": "Meta: 29.868 sócios",
+   "say": "Aí eu fiz a loucura: quinze reais, plano popular. A meta pulou pra quase trinta mil."
+  },
+  {
+   "img": "/home/claude/vid/shots/f_live16.png",
+   "from": [
+    0,
+    0,
+    1200,
+    1080
+   ],
+   "to": [
+    0,
+    0,
+    800,
+    720
+   ],
+   "tag": "COPA DO BRASIL",
+   "title": "53.418 no Castelão",
+   "caption": "Ceará 3x0 Botafogo-PB · bandeirão gigante",
+   "say": "Copa do Brasil, contra o Botafogo da Paraíba: cinquenta e três mil, bandeirão gigante... três a zero!"
+  },
+  {
+   "img": "/home/claude/vid/shots/i_sim.png",
+   "from": [
+    500,
+    100,
+    920,
+    828
+   ],
+   "to": [
+    520,
+    220,
+    880,
+    792
+   ],
+   "tag": "EMBALADO",
+   "title": "10 jogos sem perder",
+   "caption": "Inclusive 2 vitórias sobre o Fortaleza",
+   "say": "Depois, dez jogos sem perder... com duas vitórias em cima do Fortaleza."
+  },
+  {
+   "img": "/home/claude/vid/shots/j_estadio.png",
+   "from": [
+    960,
+    90,
+    960,
+    864
+   ],
+   "to": [
+    980,
+    420,
+    700,
+    630
+   ],
+   "tag": "CAMPEÃO CEARENSE",
+   "title": "57.000 · lotado",
+   "caption": "Coreografia com sinalizadores e papel picado",
+   "say": "No clássico e no jogo do título: Castelão lotado, coreografia, papel picado... e campeão cearense!"
+  },
+  {
+   "img": "/home/claude/vid/shots/j_estadio.png",
+   "from": [
+    960,
+    90,
+    960,
+    864
+   ],
+   "to": [
+    1500,
+    100,
+    420,
+    378
+   ],
+   "tag": "RESULTADO",
+   "title": "21.185 sócios",
+   "caption": "91% de ocupação no Castelão",
+   "say": "Fechei com vinte e um mil sócios e noventa e um por cento de ocupação. E você, baixava o preço?"
+  }
+ ],
+ "end": {
+  "title": "Prancheta grátis",
+  "caption": "Estádio, torcida e carreira · Android",
+  "button": "BAIXE GRÁTIS · LINK NA BIO",
+  "dur": 4.5,
+  "say": "Se quiser testar, é grátis pra Android. Link na bio!"
+ },
+ "voice_dir": "narracao/020b"
+}
