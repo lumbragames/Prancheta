@@ -1,0 +1,33 @@
+{
+ "hook": "Fiz 10 a 0... com jogada ensaiada",
+ "seed": 22,
+ "music": "music.wav",
+ "voz": "en-US-BrianMultilingualNeural",
+ "vel": "+0%",
+ "scenes": [
+  {"img": "/home/claude/vid/shots/g5_bp0_0.png", "from": [0, 0, 1350, 1080], "to": [380, 120, 1000, 900],
+   "tag": "COPA DO BRASIL", "title": "Vitória 10 x 0", "caption": "85' · Ferroviária",
+   "say": "Fiz dez a zero na Copa do Brasil... e o último gol saiu de uma jogada que eu treinei."},
+  {"img": "/home/claude/vid/shots/a1.png", "from": [0, 170, 1100, 800], "to": [0, 330, 1100, 620],
+   "tag": "ATRIBUIÇÕES", "title": "Jogadas ensaiadas", "caption": "Vitória · escanteio e falta",
+   "say": "Peguei o Vitória e achei essa aba aqui... dá pra escolher a jogada de escanteio e de falta."},
+  {"img": "/home/claude/vid/shots/a3.png", "from": [0, 330, 860, 750], "to": [0, 380, 777, 700],
+   "tag": "TREINO", "title": "Ensaio no nível máximo", "caption": "Ensaio no treino · nível 3/3",
+   "say": "Mandei a rapaziada ensaiar no treino... até o nível máximo."},
+  {"img": "/home/claude/vid/shots/g5_pre.png", "from": [836, 0, 1084, 976], "to": [840, 200, 1060, 954],
+   "tag": "AUXILIAR TÉCNICO", "title": "O ponto fraco deles", "caption": "Defendem pior: escanteio no primeiro pau",
+   "say": "Antes do jogo, o auxiliar me avisou... a Ferroviária defende mal o escanteio no primeiro pau."},
+  {"img": "/home/claude/vid/shots/g5_bp0_3.png", "from": [960, 200, 960, 880], "to": [1180, 380, 740, 666],
+   "tag": "JOGADA ENSAIADA", "title": "Escanteio... e gol!", "caption": "Lucas Halter · 85'",
+   "say": "Aí, aos oitenta e cinco... escanteio no primeiro pau, e o zagueiro Lucas Halter manda pra rede!"},
+  {"img": "/home/claude/vid/shots/g5_res.png", "from": [836, 0, 1084, 976], "to": [900, 30, 960, 864],
+   "tag": "FIM DE JOGO", "title": "10 a 0", "caption": "Halter 31' · 59' · 85'",
+   "say": "Dez a zero! E o Halter... zagueiro... fez três gols no jogo."},
+  {"img": "/home/claude/vid/shots/g5_col.png", "from": [836, 0, 1084, 1080], "to": [840, 60, 1080, 1000],
+   "tag": "NOTA 10", "title": "Zagueiro artilheiro", "caption": "Coletiva: \"Como segurar esse jogador?\"",
+   "say": "Nota dez... e na coletiva o repórter perguntou: como segurar esse jogador?"}
+ ],
+ "end": {"title": "Prancheta grátis", "caption": "Tática, bola parada e carreira · Android", "button": "BAIXE GRÁTIS · LINK NA BIO", "dur": 4.5,
+  "say": "Quer ensaiar as suas jogadas? É grátis pra Android... link na bio!"},
+ "voice_dir": "narracao/022"
+}
