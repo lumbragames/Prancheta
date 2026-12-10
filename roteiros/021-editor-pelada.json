@@ -1,0 +1,150 @@
+{
+ "hook": "Botei a galera da pelada no time...",
+ "seed": 21,
+ "music": "music.wav",
+ "voz": "en-US-BrianMultilingualNeural",
+ "vel": "+0%",
+ "scenes": [
+  {
+   "img": "/home/claude/vid/shots/d_tatica.png",
+   "from": [
+    40,
+    160,
+    1100,
+    900
+   ],
+   "to": [
+    180,
+    300,
+    800,
+    720
+   ],
+   "tag": "MEU TIME DA PELADA",
+   "title": "Zé Pelada no ataque",
+   "caption": "Ferroviário · Série D · 4-3-3",
+   "say": "Botei a galera da pelada... no time profissional. E olha no que deu."
+  },
+  {
+   "img": "/home/claude/vid/shots/b_editor.png",
+   "from": [
+    0,
+    80,
+    1100,
+    990
+   ],
+   "to": [
+    0,
+    160,
+    800,
+    720
+   ],
+   "tag": "EDITOR",
+   "title": "Dá pra editar qualquer clube",
+   "caption": "Nomes, cores, escudos e elenco",
+   "say": "Esse jogo tem um editor... dá pra trocar nome, cor e escudo de qualquer clube."
+  },
+  {
+   "img": "/home/claude/vid/shots/c_club1.png",
+   "from": [
+    820,
+    0,
+    1100,
+    990
+   ],
+   "to": [
+    830,
+    40,
+    780,
+    702
+   ],
+   "tag": "ESCUDO PRÓPRIO",
+   "title": "Mandei o meu escudo",
+   "caption": "Ferroviário · Fortaleza",
+   "say": "Peguei o Ferroviário, da Série D... e mandei um escudo que eu mesmo fiz."
+  },
+  {
+   "img": "/home/claude/vid/shots/c_club2.png",
+   "from": [
+    820,
+    60,
+    1100,
+    990
+   ],
+   "to": [
+    840,
+    100,
+    1060,
+    954
+   ],
+   "tag": "COLAR ELENCO",
+   "title": "Arena da Pelada",
+   "caption": "Um nome por linha · Aplicar lista",
+   "say": "Mudei o estádio pra Arena da Pelada... e colei a lista com o nome da rapaziada."
+  },
+  {
+   "img": "/home/claude/vid/shots/c_club4.png",
+   "from": [
+    820,
+    30,
+    1100,
+    990
+   ],
+   "to": [
+    840,
+    90,
+    1060,
+    954
+   ],
+   "tag": "NOMES NOVOS",
+   "title": "O nível não muda",
+   "caption": "Geral, idade e potencial só mudam jogando",
+   "say": "Zé Pelada, Tonhão, Bigode, Careca... Mas ó: o nível continua o mesmo. Geral e idade só mudam jogando."
+  },
+  {
+   "img": "/home/claude/vid/shots/e1.png",
+   "from": [
+    820,
+    0,
+    1100,
+    990
+   ],
+   "to": [
+    830,
+    0,
+    1060,
+    954
+   ],
+   "tag": "ESTREIA",
+   "title": "Iguatu x Ferroviário",
+   "caption": "Campeonato Cearense · fora de casa",
+   "say": "Estreia no Cearense... fora de casa, contra o Iguatu."
+  },
+  {
+   "img": "/home/claude/vid/shots/f1.png",
+   "from": [
+    820,
+    0,
+    1100,
+    990
+   ],
+   "to": [
+    830,
+    30,
+    1060,
+    954
+   ],
+   "tag": "RESULTADO",
+   "title": "Iguatu 1 x 2 Ferroviário",
+   "caption": "Careca 3' · Zé Pelada 20' · nota 8.5",
+   "say": "Careca abriu aos três... Zé Pelada fez o segundo... dois a um! E o Zé ainda foi o melhor do time."
+  }
+ ],
+ "end": {
+  "title": "Prancheta grátis",
+  "caption": "Editor de clubes e carreira · Android",
+  "button": "BAIXE GRÁTIS · LINK NA BIO",
+  "dur": 4.5,
+  "say": "Quer montar o time da sua pelada? É grátis pra Android... link na bio!"
+ },
+ "voice_dir": "narracao/021"
+}
