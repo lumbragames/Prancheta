@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+Dez a zero! E o Halter... zagueiro... fez três gols no jogo.

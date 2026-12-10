@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+Antes do jogo, o auxiliar me avisou... a Ferroviária defende mal o escanteio no primeiro pau.

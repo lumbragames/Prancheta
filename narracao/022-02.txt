@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+Peguei o Vitória e achei essa aba aqui... dá pra escolher a jogada de escanteio e de falta.
