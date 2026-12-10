@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+Estreia no Cearense... fora de casa, contra o Iguatu.

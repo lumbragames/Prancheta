@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+Esse jogo tem um editor... dá pra trocar nome, cor e escudo de qualquer clube.
