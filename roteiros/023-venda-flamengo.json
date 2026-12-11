@@ -1,0 +1,150 @@
+{
+ "hook": "Vendi meu craque... pro maior rival",
+ "seed": 23,
+ "music": "/home/claude/vid/music.wav",
+ "voz": "en-US-BrianMultilingualNeural",
+ "vel": "+0%",
+ "scenes": [
+  {
+   "img": "/home/claude/vid/shots/n4.png",
+   "from": [
+    0,
+    80,
+    1010,
+    980
+   ],
+   "to": [
+    300,
+    330,
+    760,
+    640
+   ],
+   "tag": "SALA DE NEGOCIAÇÃO",
+   "title": "Vendi pro rival",
+   "caption": "Canobbio · R$ 86,9 mi · Flamengo",
+   "say": "Vendi meu ponta... pro maior rival. E por mais que o dobro do que ele valia."
+  },
+  {
+   "img": "/home/claude/vid/shots/m0.png",
+   "from": [
+    820,
+    0,
+    1100,
+    1000
+   ],
+   "to": [
+    836,
+    0,
+    1040,
+    945
+   ],
+   "tag": "ÚLTIMO DIA DE JANELA",
+   "title": "Proposta milionária",
+   "caption": "Flamengo · R$ 76,5 mi · 184% do valor",
+   "say": "Último dia de janela no Fluminense... e chega isso: o Flamengo oferecendo setenta e seis e meio pelo Canobbio."
+  },
+  {
+   "img": "/home/claude/vid/shots/p0.png",
+   "from": [
+    836,
+    20,
+    1084,
+    1060
+   ],
+   "to": [
+    836,
+    720,
+    1084,
+    320
+   ],
+   "tag": "O JOGADOR",
+   "title": "Vale R$ 41,6 mi",
+   "caption": "Agustín Canobbio · PD · 27 anos · geral 75",
+   "say": "Só que o cara vale quarenta e um e meio... Aceitar na hora? Nada disso. Abri a sala de negociação."
+  },
+  {
+   "img": "/home/claude/vid/shots/n2.png",
+   "from": [
+    1030,
+    80,
+    880,
+    980
+   ],
+   "to": [
+    1030,
+    370,
+    880,
+    520
+   ],
+   "tag": "CONTRAPROPOSTA",
+   "title": "Pedi R$ 100 mi",
+   "caption": "Flamengo subiu para R$ 85,1 mi",
+   "say": "Pedi cem milhões. Eles falaram que não chegavam a tanto... e subiram pra oitenta e cinco."
+  },
+  {
+   "img": "/home/claude/vid/shots/n4.png",
+   "from": [
+    1030,
+    80,
+    880,
+    980
+   ],
+   "to": [
+    1030,
+    300,
+    880,
+    800
+   ],
+   "tag": "ÚLTIMA PEDIDA",
+   "title": "Fechado!",
+   "caption": "Acordo: R$ 86,9 mi",
+   "say": "Aí eu pedi oitenta e seis e novecentos... e o Flamengo: fechado!"
+  },
+  {
+   "img": "/home/claude/vid/shots/n5.png",
+   "from": [
+    0,
+    100,
+    1920,
+    900
+   ],
+   "to": [
+    600,
+    400,
+    740,
+    600
+   ],
+   "tag": "VENDIDO",
+   "title": "R$ 86,9 mi no caixa",
+   "caption": "Saldo do clube: R$ 295 mi",
+   "say": "Oitenta e seis vírgula nove milhões no caixa do Flu... o saldo foi pra duzentos e noventa e cinco."
+  },
+  {
+   "img": "/home/claude/vid/shots/fx0.png",
+   "from": [
+    836,
+    0,
+    1084,
+    985
+   ],
+   "to": [
+    860,
+    0,
+    1040,
+    945
+   ],
+   "tag": "ÚLTIMA RODADA",
+   "title": "Fla-Flu",
+   "caption": "Flamengo 1 x 1 Fluminense · Soteldo 25'",
+   "say": "E na última rodada... Fla-Flu na casa deles. Um a um, com gol do Soteldo pra gente."
+  }
+ ],
+ "end": {
+  "title": "Prancheta grátis",
+  "caption": "Mercado, negociação e carreira · Android",
+  "button": "BAIXE GRÁTIS · LINK NA BIO",
+  "dur": 4.5,
+  "say": "E aí, você vendia pro rival? Se quiser testar, é grátis pra Android... link na bio!"
+ },
+ "voice_dir": "narracao/023"
+}
