@@ -1,0 +1,150 @@
+{
+ "hook": "Segurei o Chelsea... na Champions",
+ "seed": 24,
+ "music": "/home/claude/vid/music.wav",
+ "voz": "en-US-BrianMultilingualNeural",
+ "vel": "+0%",
+ "scenes": [
+  {
+   "img": "/home/claude/vid/shots/u4.png",
+   "from": [
+    20,
+    90,
+    1000,
+    900
+   ],
+   "to": [
+    20,
+    440,
+    640,
+    576
+   ],
+   "tag": "NOVA CHAMPIONS",
+   "title": "À frente do Real Madrid",
+   "caption": "Club Brugge · 10º na fase de liga",
+   "say": "Peguei o Club Brugge na nova Champions... e terminei na frente do Real Madrid."
+  },
+  {
+   "img": "/home/claude/vid/shots/u1.png",
+   "from": [
+    20,
+    90,
+    1000,
+    900
+   ],
+   "to": [
+    20,
+    560,
+    640,
+    576
+   ],
+   "tag": "36 CLUBES · 1 TABELA",
+   "title": "Começou em 33º",
+   "caption": "Fase de liga · 8 jogos · top 8 direto",
+   "say": "Agora são trinta e seis clubes numa tabela só. E o Brugge começou lá embaixo... trigésimo terceiro."
+  },
+  {
+   "img": "/home/claude/vid/shots/m0.png",
+   "from": [
+    836,
+    0,
+    1084,
+    976
+   ],
+   "to": [
+    836,
+    230,
+    1060,
+    640
+   ],
+   "tag": "AUXILIAR TÉCNICO",
+   "title": "Chelsea fora de casa",
+   "caption": "Marcar o Caicedo · linha mais baixa",
+   "say": "Terceira rodada: Chelsea fora. O auxiliar mandou marcar o Caicedo e baixar a linha."
+  },
+  {
+   "img": "/home/claude/vid/shots/l_intro1.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    300,
+    60,
+    1000,
+    900
+   ],
+   "tag": "AO VIVO EM 3D",
+   "title": "Chelsea até o fim",
+   "caption": "Champions · 3ª rodada",
+   "say": "Joguei ao vivo... com a torcida deles gritando: Chelsea até o fim."
+  },
+  {
+   "img": "/home/claude/vid/shots/lv066.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    500,
+    100,
+    1000,
+    900
+   ],
+   "tag": "PRESSÃO TOTAL",
+   "title": "66% de posse deles",
+   "caption": "Chelsea pressiona, o Brugge acuado",
+   "say": "Os caras com sessenta e seis por cento de posse... pressão o jogo inteiro."
+  },
+  {
+   "img": "/home/claude/vid/shots/r0.png",
+   "from": [
+    836,
+    0,
+    1084,
+    976
+   ],
+   "to": [
+    836,
+    420,
+    1084,
+    976
+   ],
+   "tag": "FIM DE JOGO",
+   "title": "0 x 0 com o Chelsea",
+   "caption": "Melhor do time: Mignolet · nota 8.1",
+   "say": "E o Mignolet pegou tudo... Zero a zero fora de casa. Nota oito ponto um pra ele."
+  },
+  {
+   "img": "/home/claude/vid/shots/u4.png",
+   "from": [
+    20,
+    330,
+    800,
+    720
+   ],
+   "to": [
+    20,
+    520,
+    560,
+    504
+   ],
+   "tag": "FASE DE LIGA",
+   "title": "10º com 15 pontos",
+   "caption": "4V 3E 1D · 1 ponto do top 8",
+   "say": "Depois segurei o Arsenal e meti seis no Dínamo de Kiev. Fechei em décimo... a um ponto do top oito."
+  }
+ ],
+ "end": {
+  "title": "Prancheta grátis",
+  "caption": "Champions, Libertadores e carreira · Android",
+  "button": "BAIXE GRÁTIS · LINK NA BIO",
+  "dur": 4.5,
+  "say": "Agora é playoff contra o Fenerbahçe. Você segurava o Chelsea? É grátis pra Android, link na bio!"
+ },
+ "voice_dir": "narracao/024"
+}
