@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+Cobrei o Memphis no vestiário... e olha o que ele me respondeu.

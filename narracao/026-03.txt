@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+Clássico contra o São Paulo... o garoto começou, e o Memphis foi pro banco.
