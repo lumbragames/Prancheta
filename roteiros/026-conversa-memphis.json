@@ -1,0 +1,169 @@
+{
+ "hook": "Cobrei o Memphis... e ele respondeu",
+ "seed": 26,
+ "music": "/home/claude/vid/music.wav",
+ "voz": "en-US-BrianMultilingualNeural",
+ "vel": "+0%",
+ "scenes": [
+  {
+   "img": "/home/claude/vid/shots/talk_m2.png",
+   "from": [
+    1040,
+    20,
+    660,
+    600
+   ],
+   "to": [
+    1070,
+    40,
+    600,
+    540
+   ],
+   "tag": "CONVERSA INDIVIDUAL",
+   "title": "Cobrei o Memphis...",
+   "caption": "Corinthians · modo livre",
+   "say": "Cobrei o Memphis no vestiário... e olha o que ele me respondeu."
+  },
+  {
+   "img": "/home/claude/vid/shots/talk_g2.png",
+   "from": [
+    1060,
+    20,
+    620,
+    560
+   ],
+   "to": [
+    1110,
+    40,
+    520,
+    470
+   ],
+   "tag": "PROMESSA",
+   "title": "Vaga de titular pro garoto",
+   "caption": "Gui Negão · 19 anos · moral +11",
+   "say": "Aí chamei o Gui Negão, um garoto de dezenove anos... e prometi vaga de titular."
+  },
+  {
+   "img": "/home/claude/vid/shots/tat3.png",
+   "from": [
+    0,
+    240,
+    1160,
+    840
+   ],
+   "to": [
+    380,
+    260,
+    780,
+    820
+   ],
+   "tag": "CLÁSSICO",
+   "title": "Memphis no banco",
+   "caption": "São Paulo x Corinthians · Paulistão",
+   "say": "Clássico contra o São Paulo... o garoto começou, e o Memphis foi pro banco."
+  },
+  {
+   "img": "/home/claude/vid/shots/ht_clean.png",
+   "from": [
+    830,
+    0,
+    1080,
+    980
+   ],
+   "to": [
+    1000,
+    60,
+    720,
+    650
+   ],
+   "tag": "INTERVALO",
+   "title": "Perdendo de 1 a 0",
+   "caption": "Pênalti do Calleri aos 37'",
+   "say": "Pênalti pra eles... intervalo, zero a um. Não teve jeito: coloquei o Memphis."
+  },
+  {
+   "img": "/home/claude/vid/shots/sp5_011.png",
+   "from": [
+    0,
+    0,
+    920,
+    830
+   ],
+   "to": [
+    560,
+    180,
+    740,
+    660
+   ],
+   "tag": "AO VIVO EM 3D",
+   "title": "A virada",
+   "caption": "Bidon 70' · Garro 85' · Romero 86'",
+   "say": "E aí virou! Pênalti, pênalti... e no fim, escanteio do Memphis pro Romero."
+  },
+  {
+   "img": "/home/claude/vid/shots/res1.png",
+   "from": [
+    830,
+    0,
+    1080,
+    980
+   ],
+   "to": [
+    850,
+    560,
+    560,
+    500
+   ],
+   "tag": "FIM DE JOGO",
+   "title": "São Paulo 1 x 3 Corinthians",
+   "caption": "Melhor em campo: Memphis (7.8)",
+   "say": "Três a um no clássico. E o melhor em campo? O Memphis."
+  },
+  {
+   "img": "/home/claude/vid/shots/talk_m4.png",
+   "from": [
+    1040,
+    20,
+    660,
+    600
+   ],
+   "to": [
+    1070,
+    40,
+    600,
+    540
+   ],
+   "tag": "DEPOIS DO JOGO",
+   "title": "Fui lá e elogiei",
+   "caption": "Memphis · moral +7",
+   "say": "Depois fui lá e elogiei. Resposta: isso me dá muita confiança."
+  },
+  {
+   "img": "/home/claude/vid/shots/promessa2.png",
+   "from": [
+    1330,
+    0,
+    590,
+    530
+   ],
+   "to": [
+    1340,
+    10,
+    560,
+    500
+   ],
+   "tag": "E O GAROTO?",
+   "title": "Promessa cumprida",
+   "caption": "Gui Negão · moral +5",
+   "say": "E o garoto? Continuou jogando... promessa cumprida."
+  }
+ ],
+ "end": {
+  "title": "Prancheta grátis",
+  "caption": "Conversas, clássicos e carreira · Android",
+  "button": "BAIXE GRÁTIS · LINK NA BIO",
+  "dur": 4.5,
+  "say": "Cada jogador reage de um jeito. Se quiser testar, é grátis, link na bio!"
+ },
+ "voice_dir": "narracao/026"
+}
