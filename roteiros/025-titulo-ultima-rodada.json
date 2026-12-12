@@ -1,0 +1,150 @@
+{
+ "hook": "Campeão... na última rodada",
+ "seed": 25,
+ "music": "/home/claude/vid/music.wav",
+ "voz": "en-US-BrianMultilingualNeural",
+ "vel": "+0%",
+ "scenes": [
+  {
+   "img": "/home/claude/vid/shots/cel1.png",
+   "from": [
+    460,
+    200,
+    1000,
+    900
+   ],
+   "to": [
+    560,
+    330,
+    800,
+    720
+   ],
+   "tag": "SÉRIE B 2026",
+   "title": "Campeão na última rodada",
+   "caption": "América-MG · modo livre",
+   "say": "Eu nem era o líder... e terminei campeão na última rodada."
+  },
+  {
+   "img": "/home/claude/vid/shots/t41c.png",
+   "from": [
+    0,
+    0,
+    450,
+    345
+   ],
+   "to": [
+    0,
+    20,
+    330,
+    220
+   ],
+   "tag": "2 RODADAS PRO FIM",
+   "title": "Empatado com o Ceará",
+   "caption": "80 pontos cada · Série B",
+   "say": "Peguei o América-MG na Série B. Faltando duas rodadas... eu e o Ceará empatados com oitenta pontos."
+  },
+  {
+   "img": "/home/claude/vid/shots/pre2.png",
+   "from": [
+    836,
+    0,
+    1084,
+    976
+   ],
+   "to": [
+    840,
+    330,
+    1060,
+    560
+   ],
+   "tag": "ÚLTIMA RODADA",
+   "title": "Avaí fora de casa",
+   "caption": "Auxiliar: atacar pelo lado direito",
+   "say": "Última rodada, fora contra o Avaí. O auxiliar mandou atacar pela direita."
+  },
+  {
+   "img": "/home/claude/vid/shots/ava_042.png",
+   "from": [
+    0,
+    0,
+    1150,
+    1040
+   ],
+   "to": [
+    0,
+    0,
+    900,
+    810
+   ],
+   "tag": "AO VIVO EM 3D",
+   "title": "Empate de falta",
+   "caption": "Igor Siqueira 11' · Eduardo Queiroz 42'",
+   "say": "Saí na frente com o Igor Siqueira... e no fim do primeiro tempo, gol de falta deles. Um a um."
+  },
+  {
+   "img": "/home/claude/vid/shots/ava_fim.png",
+   "from": [
+    400,
+    0,
+    1300,
+    1080
+   ],
+   "to": [
+    820,
+    380,
+    880,
+    790
+   ],
+   "tag": "FIM DE JOGO",
+   "title": "Avaí 1 x 2 América-MG",
+   "caption": "Fabrício Barbosa 71' · 14 finalizações",
+   "say": "No intervalo, motivei o time. E aos setenta e um... Fabrício Barbosa. Dois a um!"
+  },
+  {
+   "img": "/home/claude/vid/shots/cel2.png",
+   "from": [
+    1380,
+    560,
+    520,
+    520
+   ],
+   "to": [
+    1395,
+    630,
+    495,
+    450
+   ],
+   "tag": "E O CEARÁ?",
+   "title": "Perdeu em casa",
+   "caption": "Ceará 0 x 1 Juventude",
+   "say": "E o Ceará? Perdeu em casa pro Juventude. Título meu!"
+  },
+  {
+   "img": "/home/claude/vid/shots/sa27c.png",
+   "from": [
+    0,
+    0,
+    330,
+    272
+   ],
+   "to": [
+    0,
+    30,
+    300,
+    240
+   ],
+   "tag": "PLAYOFF DE ACESSO",
+   "title": "O 5º e o 6º subiram",
+   "caption": "Juventude e Cuiabá na Série A 2027",
+   "say": "E no playoff de acesso, o quinto e o sexto passaram por cima do Sport e do Fortaleza. Juventude e Cuiabá subiram junto comigo."
+  }
+ ],
+ "end": {
+  "title": "Prancheta grátis",
+  "caption": "Série B, playoff e carreira · Android",
+  "button": "BAIXE GRÁTIS · LINK NA BIO",
+  "dur": 4.5,
+  "say": "Agora é Série A. Se quiser testar, é grátis pra Android, link na bio!"
+ },
+ "voice_dir": "narracao/025"
+}
