@@ -1,0 +1,169 @@
+{
+ "hook": "Recebi proposta da Arábia...",
+ "seed": 27,
+ "music": "/home/claude/vid/music.wav",
+ "voz": "en-US-BrianMultilingualNeural",
+ "vel": "+0%",
+ "scenes": [
+  {
+   "img": "/home/claude/vid/shots/e1.png",
+   "from": [
+    820,
+    0,
+    1100,
+    990
+   ],
+   "to": [
+    830,
+    40,
+    1000,
+    900
+   ],
+   "tag": "PROPOSTA DE EMPREGO",
+   "title": "Proposta da Arábia",
+   "caption": "Abha · Saudi Pro League",
+   "say": "Recebi uma proposta da Arábia Saudita... e consegui estragar tudo."
+  },
+  {
+   "img": "/home/claude/vid/shots/c4.png",
+   "from": [
+    0,
+    100,
+    1100,
+    990
+   ],
+   "to": [
+    20,
+    110,
+    800,
+    720
+   ],
+   "tag": "COMEÇO",
+   "title": "Santa Cruz na Série C",
+   "caption": "Modo livre · salário R$ 29 mil/sem.",
+   "say": "Eu tava no Santa Cruz, na Série C, ganhando vinte e nove mil por semana."
+  },
+  {
+   "img": "/home/claude/vid/shots/d1.png",
+   "from": [
+    480,
+    90,
+    960,
+    900
+   ],
+   "to": [
+    520,
+    110,
+    880,
+    800
+   ],
+   "tag": "3 MESES DEPOIS",
+   "title": "Campeão pernambucano",
+   "caption": "Final contra o Sport · 9 vitórias em 14 jogos",
+   "say": "Três meses depois... campeão pernambucano, em cima do Sport."
+  },
+  {
+   "img": "/home/claude/vid/shots/e1.png",
+   "from": [
+    830,
+    100,
+    1000,
+    900
+   ],
+   "to": [
+    830,
+    100,
+    760,
+    690
+   ],
+   "tag": "A PROPOSTA",
+   "title": "R$ 75 mil por semana",
+   "caption": "Abha · 17º de 18 · projeto muito difícil",
+   "say": "Aí chega o Abha, da Arábia: setenta e cinco mil por semana. Quase três vezes o meu salário."
+  },
+  {
+   "img": "/home/claude/vid/shots/neg1.png",
+   "from": [
+    820,
+    0,
+    1100,
+    990
+   ],
+   "to": [
+    830,
+    120,
+    820,
+    740
+   ],
+   "tag": "NEGOCIAÇÃO",
+   "title": "Pedi R$ 120 mil",
+   "caption": "3 anos · verba de R$ 5,3 mi pra contratar",
+   "say": "E eu, me achando... pedi cento e vinte mil, três anos de contrato e cinco milhões pra contratar."
+  },
+  {
+   "img": "/home/claude/vid/shots/neg2.png",
+   "from": [
+    440,
+    0,
+    1100,
+    990
+   ],
+   "to": [
+    480,
+    0,
+    960,
+    860
+   ],
+   "tag": "RECUSADO",
+   "title": "Última chance",
+   "caption": "\"O clube recusou esses termos\"",
+   "say": "Recusaram. Última chance."
+  },
+  {
+   "img": "/home/claude/vid/shots/neg4.png",
+   "from": [
+    820,
+    0,
+    1100,
+    990
+   ],
+   "to": [
+    830,
+    30,
+    1080,
+    970
+   ],
+   "tag": "2ª TENTATIVA",
+   "title": "R$ 98 mil + meta ambiciosa",
+   "caption": "Sem verba · 3 anos",
+   "say": "Baixei pra noventa e oito mil, abri mão da verba e prometi meta ambiciosa..."
+  },
+  {
+   "img": "/home/claude/vid/shots/neg5.png",
+   "from": [
+    560,
+    0,
+    800,
+    720
+   ],
+   "to": [
+    300,
+    0,
+    1300,
+    1080
+   ],
+   "tag": "FIM DA NEGOCIAÇÃO",
+   "title": "O Abha desistiu",
+   "caption": "De volta à Série C com o Santa Cruz",
+   "say": "e o Abha simplesmente desistiu. Voltei pra Série C."
+  }
+ ],
+ "end": {
+  "title": "Prancheta grátis",
+  "caption": "Propostas, contratos e carreira · Android",
+  "button": "BAIXE GRÁTIS · LINK NA BIO",
+  "dur": 4.5,
+  "say": "E aí, você teria aceitado os setenta e cinco? Se quiser testar, é grátis, link na bio!"
+ },
+ "voice_dir": "narracao/027"
+}
