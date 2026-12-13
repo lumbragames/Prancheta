@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+Meu auxiliar avisou: o ataque deles é mais forte que a nossa defesa. Então baixei a linha e botei marcação individual no Arrascaeta.
