@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+Eu tava no Santa Cruz, na Série C, ganhando vinte e nove mil por semana.
