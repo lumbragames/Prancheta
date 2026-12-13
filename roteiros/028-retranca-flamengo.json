@@ -1,0 +1,131 @@
+{
+ "hook": "O Flamengo jogou sozinho... e perdeu",
+ "seed": 28,
+ "music": "/home/claude/vid/music.wav",
+ "voz": "en-US-BrianMultilingualNeural",
+ "vel": "+0%",
+ "scenes": [
+  {
+   "img": "/home/claude/vid/shots/f1.png",
+   "from": [
+    808,
+    0,
+    1112,
+    1000
+   ],
+   "to": [
+    880,
+    0,
+    960,
+    865
+   ],
+   "tag": "CLÁSSICO",
+   "title": "Vasco x Flamengo",
+   "caption": "Carioca · 3ª rodada · modo livre",
+   "say": "O Flamengo jogou sozinho no clássico... e perdeu. Deixa eu te contar."
+  },
+  {
+   "img": "/home/claude/vid/shots/f1.png",
+   "from": [
+    840,
+    260,
+    1050,
+    945
+   ],
+   "to": [
+    850,
+    450,
+    760,
+    685
+   ],
+   "tag": "AUXILIAR TÉCNICO",
+   "title": "Retranca no clássico",
+   "caption": "Linha mais baixa + marcação no Arrascaeta",
+   "say": "Meu auxiliar avisou: o ataque deles é mais forte que a nossa defesa. Então baixei a linha e botei marcação individual no Arrascaeta."
+  },
+  {
+   "img": "/home/claude/vid/shots/f3.png",
+   "from": [
+    300,
+    0,
+    1200,
+    1080
+   ],
+   "to": [
+    760,
+    200,
+    800,
+    720
+   ],
+   "tag": "AO VIVO EM 3D",
+   "title": "Bola rolando",
+   "caption": "Vasco em casa contra o Flamengo",
+   "say": "Bola rolando... e o Flamengo veio pra cima desde o primeiro minuto."
+  },
+  {
+   "img": "/home/claude/vid/shots/ht.png",
+   "from": [
+    808,
+    0,
+    1112,
+    1000
+   ],
+   "to": [
+    830,
+    40,
+    1000,
+    900
+   ],
+   "tag": "INTERVALO",
+   "title": "1 a 0 pra gente",
+   "caption": "Vegetti aos 32' · finalizações 1–5",
+   "say": "Só que aos trinta e dois o Vegetti fez o gol. Intervalo: um a zero... com uma finalização nossa contra cinco deles."
+  },
+  {
+   "img": "/home/claude/vid/shots/l5.png",
+   "from": [
+    1230,
+    60,
+    700,
+    630
+   ],
+   "to": [
+    1290,
+    170,
+    600,
+    540
+   ],
+   "tag": "SEGUNDO TEMPO",
+   "title": "Puro sofrimento",
+   "caption": "Trave aos 87' · defesa aos 89'",
+   "say": "O segundo tempo foi sofrimento. Pedro na trave aos oitenta e sete... e o goleiro salvando cara a cara aos oitenta e nove."
+  },
+  {
+   "img": "/home/claude/vid/shots/g_sum.png",
+   "from": [
+    808,
+    0,
+    1112,
+    1000
+   ],
+   "to": [
+    830,
+    20,
+    1090,
+    640
+   ],
+   "tag": "FIM DE JOGO",
+   "title": "Vasco 1 x 0 Flamengo",
+   "caption": "40% de posse · 4 finalizações contra 8",
+   "say": "Quarenta por cento de posse, quatro chutes contra oito... e deu Vasco, um a zero!"
+  }
+ ],
+ "end": {
+  "title": "Prancheta grátis",
+  "caption": "Tática, auxiliar e jogo ao vivo em 3D · Android",
+  "button": "BAIXE GRÁTIS · LINK NA BIO",
+  "dur": 4.5,
+  "say": "Você jogaria na retranca também? Se quiser testar, é grátis, link na bio!"
+ },
+ "voice_dir": "narracao/028"
+}
