@@ -8,16 +8,16 @@
   {
    "img": "/home/claude/vid/shots/a14_apresentacao.png",
    "from": [
-    300,
-    60,
-    1500,
-    1000
+    380,
+    100,
+    1100,
+    990
    ],
    "to": [
-    880,
+    900,
     230,
     900,
-    760
+    810
    ],
    "tag": "REDE DE OLHEIROS",
    "title": "Reforço confirmado",
@@ -28,15 +28,15 @@
    "img": "/home/claude/vid/shots/a04_contratado.png",
    "from": [
     10,
-    270,
-    940,
-    850
+    280,
+    930,
+    840
    ],
    "to": [
-    20,
-    290,
-    920,
-    520
+    15,
+    285,
+    760,
+    684
    ],
    "tag": "OLHEIROS",
    "title": "Contratei um olheiro",
@@ -46,16 +46,16 @@
   {
    "img": "/home/claude/vid/shots/a07_relatorios.png",
    "from": [
-    950,
-    280,
-    930,
-    520
+    955,
+    240,
+    915,
+    824
    ],
    "to": [
-    960,
-    540,
-    920,
-    120
+    965,
+    380,
+    640,
+    576
    ],
    "tag": "RELATÓRIOS",
    "title": "3 relatórios",
@@ -71,10 +71,10 @@
     1080
    ],
    "to": [
-    840,
-    20,
+    835,
+    10,
     1040,
-    640
+    936
    ],
    "tag": "A FICHA DE VERDADE",
    "title": "Geral 72 · pot. 72–75",
@@ -85,18 +85,18 @@
    "img": "/home/claude/vid/shots/a11_bid2.png",
    "from": [
     1030,
-    80,
-    870,
-    620
+    60,
+    860,
+    775
    ],
    "to": [
     1030,
-    300,
-    870,
-    400
+    280,
+    720,
+    648
    ],
    "tag": "ÚLTIMA SEMANA DE MERCADO",
-   "title": "Boca pediu R$ 2,3 mi",
+   "title": "Pediram R$ 2,3 mi",
    "caption": "Ofereci R$ 2,0 mi · empresário pediu R$ 73 mil/sem.",
    "say": "Última semana de mercado. O Boca pediu dois vírgula três milhões... paguei. E o empresário pediu setenta e três mil por semana."
   },
