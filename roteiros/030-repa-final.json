@@ -1,0 +1,131 @@
+{
+ "hook": "Zero chutes no Re-Pa... e campeão",
+ "seed": 30,
+ "music": "/home/claude/vid/music.wav",
+ "voz": "en-US-BrianMultilingualNeural",
+ "vel": "+0%",
+ "scenes": [
+  {
+   "img": "/home/claude/vid/shots/d01.png",
+   "from": [
+    420,
+    200,
+    1080,
+    972
+   ],
+   "to": [
+    480,
+    260,
+    960,
+    864
+   ],
+   "tag": "ATUALIZAÇÃO 8.0",
+   "title": "Campeão paraense",
+   "caption": "Paysandu · técnico em início de carreira",
+   "say": "Eu não chutei uma bola sequer na final do Re-Pa... e mesmo assim levantei a taça."
+  },
+  {
+   "img": "/home/claude/vid/shots/b04_pre.png",
+   "from": [
+    835,
+    0,
+    1050,
+    945
+   ],
+   "to": [
+    860,
+    0,
+    1000,
+    900
+   ],
+   "tag": "CLÁSSICO COM NOME DE VERDADE",
+   "title": "Final: Remo x Paysandu",
+   "caption": "Campeonato Paraense · fora de casa",
+   "say": "Atualização nova: clássico com nome de verdade. Peguei o Paysandu... e caí no Re-Pa, na final."
+  },
+  {
+   "img": "/home/claude/vid/shots/b03_tatica.png",
+   "from": [
+    800,
+    100,
+    1080,
+    972
+   ],
+   "to": [
+    855,
+    160,
+    1015,
+    914
+   ],
+   "tag": "NOVO NA TÁTICA",
+   "title": "Sem a bola: 4-5-1",
+   "caption": "Força da marcação: forte",
+   "say": "Testei a tática nova: sem a bola, o time fecha num quatro, cinco, um. E marcação forte."
+  },
+  {
+   "img": "/home/claude/vid/shots/c_cm_46.png",
+   "from": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "to": [
+    330,
+    640,
+    1290,
+    440
+   ],
+   "tag": "MOMENTO DO TÉCNICO",
+   "title": "Eles dominam o meio",
+   "caption": "46' · 39% de posse · eu decido",
+   "say": "No segundo tempo o jogo para... momento do técnico. O Remo mandando no meio. Eu gritei: pressão total!"
+  },
+  {
+   "img": "/home/claude/vid/shots/d02_comemorar.png",
+   "from": [
+    830,
+    0,
+    1060,
+    480
+   ],
+   "to": [
+    830,
+    240,
+    1060,
+    240
+   ],
+   "tag": "FIM DE JOGO",
+   "title": "0 x 0 · 5 a 0 em chutes",
+   "caption": "Remo 5 finalizações · Paysandu 0",
+   "say": "Zero a zero. O Remo chutou cinco vezes... e a gente, nenhuma."
+  },
+  {
+   "img": "/home/claude/vid/shots/d02_comemorar.png",
+   "from": [
+    830,
+    0,
+    1060,
+    480
+   ],
+   "to": [
+    1050,
+    80,
+    600,
+    190
+   ],
+   "tag": "PÊNALTIS",
+   "title": "Pênaltis: 2 x 3",
+   "caption": "Paysandu campeão paraense",
+   "say": "Mas nos pênaltis... três a dois pra gente. Campeão paraense, no Re-Pa, sem dar um chute!"
+  }
+ ],
+ "end": {
+  "title": "Prancheta grátis",
+  "caption": "Atualização 8.0 · Android",
+  "button": "BAIXE GRÁTIS · LINK NA BIO",
+  "dur": 4.5,
+  "say": "Justo ou roubado? Se quiser testar a atualização, é grátis, link na bio!"
+ },
+ "voice_dir": "narracao/030"
+}
