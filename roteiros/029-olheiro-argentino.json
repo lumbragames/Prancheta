@@ -1,0 +1,29 @@
+{
+ "hook": "Meu olheiro achou um camisa 10... de 36 anos",
+ "seed": 29,
+ "music": "/home/claude/vid/music.wav",
+ "voz": "en-US-BrianMultilingualNeural",
+ "vel": "+0%",
+ "scenes": [
+  {"img": "/home/claude/vid/shots/a14_apresentacao.png", "from": [300, 60, 1500, 1000], "to": [880, 230, 900, 760],
+   "tag": "REDE DE OLHEIROS", "title": "Reforço confirmado", "caption": "Bahia · Série A · modo livre",
+   "say": "Contratei um olheiro na Argentina... e olha quem ele me indicou. Um camisa dez de trinta e seis anos."},
+  {"img": "/home/claude/vid/shots/a04_contratado.png", "from": [10, 270, 940, 850], "to": [20, 290, 920, 520],
+   "tag": "OLHEIROS", "title": "Contratei um olheiro", "caption": "Conhece a Argentina · meio-campistas · precisão 74%",
+   "say": "Peguei o Bahia, fui no mercado, aba olheiros... e contratei o Gonzalo Peralta. Ele conhece a Argentina e é especialista em meio-campo."},
+  {"img": "/home/claude/vid/shots/a07_relatorios.png", "from": [950, 280, 930, 520], "to": [960, 540, 920, 120],
+   "tag": "RELATÓRIOS", "title": "3 relatórios", "caption": "Depois de 10 jogos simulados",
+   "say": "Simulei dez jogos... e chegaram três relatórios. Um deles era o Ander Herrera, do Boca. Potencial estimado: setenta e seis."},
+  {"img": "/home/claude/vid/shots/a08_herrera.png", "from": [830, 0, 1070, 1080], "to": [840, 20, 1040, 640],
+   "tag": "A FICHA DE VERDADE", "title": "Geral 72 · pot. 72–75", "caption": "O relatório dizia: geral ~70 · potencial ~76",
+   "say": "Abri a ficha... geral setenta e dois, potencial de setenta e dois a setenta e cinco. O olheiro exagerou um pouquinho... mas passou perto."},
+  {"img": "/home/claude/vid/shots/a11_bid2.png", "from": [1030, 80, 870, 620], "to": [1030, 300, 870, 400],
+   "tag": "ÚLTIMA SEMANA DE MERCADO", "title": "Boca pediu R$ 2,3 mi", "caption": "Ofereci R$ 2,0 mi · empresário pediu R$ 73 mil/sem.",
+   "say": "Era a última semana de mercado. Ofereci dois milhões... o Boca pediu dois vírgula três. Paguei. Aí o empresário pediu setenta e três mil por semana."},
+  {"img": "/home/claude/vid/shots/a13_assinado.png", "from": [20, 80, 1000, 1000], "to": [120, 150, 800, 720],
+   "tag": "ASSINADO", "title": "Fechado por 1 ano", "caption": "R$ 2,3 mi + R$ 73 mil/sem. · camisa 10",
+   "say": "Fechei por um ano... e ele ainda chegou vestindo a dez."}
+ ],
+ "end": {"title": "Prancheta grátis", "caption": "Olheiros, mercado e negociação · Android", "button": "BAIXE GRÁTIS · LINK NA BIO", "dur": 4.5,
+   "say": "E aí, você contratava ele também? Se quiser testar, é grátis, link na bio!"}
+}
