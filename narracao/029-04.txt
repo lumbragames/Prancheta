@@ -1,3 +1,3 @@
 #voz=en-US-BrianMultilingualNeural
 #vel=+0%
-Abri a ficha... geral setenta e dois, potencial de setenta e dois a setenta e cinco. O olheiro exagerou um pouquinho... mas passou perto.
+Abri a ficha: setenta e dois, potencial até setenta e cinco. O olheiro exagerou... mas passou perto.
