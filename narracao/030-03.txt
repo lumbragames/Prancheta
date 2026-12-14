@@ -1,0 +1,3 @@
+#voz=en-US-BrianMultilingualNeural
+#vel=+0%
+Testei a tática nova: sem a bola, o time fecha num quatro, cinco, um. E marcação forte.
