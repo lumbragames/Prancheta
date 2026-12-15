@@ -1,0 +1,150 @@
+{
+ "hook": "Contratei um japonês... pro Moto Club",
+ "seed": 31,
+ "music": "/home/claude/vid/music.wav",
+ "voz": "en-US-BrianMultilingualNeural",
+ "vel": "+0%",
+ "scenes": [
+  {
+   "img": "/home/claude/vid/shots/keep/e04_apres.png",
+   "from": [
+    880,
+    150,
+    1000,
+    900
+   ],
+   "to": [
+    905,
+    235,
+    930,
+    838
+   ],
+   "tag": "ATUALIZAÇÃO 8.0.1",
+   "title": "Reforço do Japão",
+   "caption": "Moto Club · Série D",
+   "say": "Eu contratei um japonês... pro Moto Club, lá da Série D."
+  },
+  {
+   "img": "/home/claude/vid/shots/keep/c05_jp_ata.png",
+   "from": [
+    970,
+    260,
+    950,
+    820
+   ],
+   "to": [
+    990,
+    275,
+    920,
+    800
+   ],
+   "tag": "NOVO: FILTRO DE PAÍS",
+   "title": "País: Japão",
+   "caption": "Mercado › Buscar › só atacantes",
+   "say": "Atualização nova: filtro de país na busca. Botei Japão, só atacante."
+  },
+  {
+   "img": "/home/claude/vid/shots/keep/c06_ficha.png",
+   "from": [
+    836,
+    20,
+    1060,
+    950
+   ],
+   "to": [
+    836,
+    250,
+    1070,
+    960
+   ],
+   "tag": "ACHADO",
+   "title": "Kaito Yamamoto · 63",
+   "caption": "Kashima Antlers · finalização 77",
+   "say": "Achei o Yamamoto, do Kashima. Finalização setenta e sete... e o melhor do meu time era cinquenta e quatro."
+  },
+  {
+   "img": "/home/claude/vid/shots/keep/d07_veto.png",
+   "from": [
+    1030,
+    110,
+    880,
+    790
+   ],
+   "to": [
+    1030,
+    140,
+    880,
+    790
+   ],
+   "tag": "SALA DE NEGOCIAÇÃO",
+   "title": "R$ 605 mil? Não.",
+   "caption": "R$ 765 mil: o Kashima topou",
+   "say": "Ofereci seiscentos e cinco mil... recusaram. Subi pra setecentos e sessenta e cinco... e o Kashima topou!"
+  },
+  {
+   "img": "/home/claude/vid/shots/keep/d07_veto.png",
+   "from": [
+    280,
+    320,
+    520,
+    470
+   ],
+   "to": [
+    1040,
+    300,
+    860,
+    775
+   ],
+   "tag": "VETADO",
+   "title": "A diretoria vetou",
+   "caption": "O salário estourava o teto",
+   "say": "Aí veio a bomba... a minha própria diretoria vetou. O salário dele estourava o teto."
+  },
+  {
+   "img": "/home/claude/vid/shots/keep/e02_assinado.png",
+   "from": [
+    1040,
+    330,
+    860,
+    780
+   ],
+   "to": [
+    180,
+    150,
+    700,
+    640
+   ],
+   "tag": "SEGUNDA TENTATIVA",
+   "title": "Assinado!",
+   "caption": "R$ 830 mil · R$ 10 mil/sem. · 1 ano",
+   "say": "Voltei pra sala, paguei oitocentos e trinta mil... e ofereci dez mil por semana. Assinado!"
+  },
+  {
+   "img": "/home/claude/vid/shots/keep/f04_res.png",
+   "from": [
+    840,
+    0,
+    1060,
+    955
+   ],
+   "to": [
+    890,
+    40,
+    960,
+    865
+   ],
+   "tag": "ESTREIA",
+   "title": "3 x 1 no IAPE",
+   "caption": "Yamamoto 15' e 51' · nota 9.0",
+   "say": "Estreia no Maranhense: três a um no IAPE... dois gols dele. Nota nove!"
+  }
+ ],
+ "end": {
+  "title": "Prancheta grátis",
+  "caption": "Atualização 8.0.1 · Android",
+  "button": "BAIXE GRÁTIS · LINK NA BIO",
+  "dur": 4.5,
+  "say": "Valeu a pena? Se quiser testar, é grátis, link na bio!"
+ },
+ "voice_dir": "narracao/031"
+}
